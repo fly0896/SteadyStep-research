@@ -1,0 +1,3 @@
+model,train_years,test_year,n_train_days,n_test_days,MAE,RMSE,Poisson_deviance,observed_weather_not_forecasts,population
+seasonal_baseline,2021-2024,2025,600,129,6.410401352250701,17.28998071191199,13.68927742404211,True,"NYC all ages, heat syndrome ED visits, not exercise-specific"
+local_heat_model,2021-2024,2025,600,129,4.012383272665175,11.34548681917068,4.071601523802618,True,"NYC all ages, heat syndrome ED visits, not exercise-specific"

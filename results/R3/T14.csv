@@ -1,0 +1,7 @@
+model,n,states,iterations,gradient,converged
+development_relative_climate,439900,48,5,3.07519995233053e-10,True
+development_absolute_climate,439900,48,5,3.082226979438034e-10,True
+development_relative_vulnerability,439900,48,5,3.137692393178056e-10,True
+replication2025_relative_climate,96125,45,15,9.92813820343775e-10,True
+replication2025_absolute_climate,96125,45,15,9.779879372792722e-10,True
+replication2025_relative_vulnerability,96125,45,15,9.958391477688495e-10,True

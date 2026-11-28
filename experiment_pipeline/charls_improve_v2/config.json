@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-11",
+  "seed": 202611119,
+  "device": "cuda:0",
+  "threads": 6,
+  "outer_folds": 5,
+  "max_epochs": 180,
+  "patience": 20,
+  "batch_size": 256,
+  "refit_seeds": [202611111, 202611112, 202611113],
+  "hp_grid": [
+    {"width": 64, "blocks": 1, "dropout": 0.2, "lr": 0.001, "weight_decay": 0.01, "ensemble_k": 16, "embedding_dim": 8, "n_bins": 8},
+    {"width": 64, "blocks": 2, "dropout": 0.3, "lr": 0.001, "weight_decay": 0.01, "ensemble_k": 16, "embedding_dim": 8, "n_bins": 16},
+    {"width": 128, "blocks": 2, "dropout": 0.3, "lr": 0.0005, "weight_decay": 0.003, "ensemble_k": 16, "embedding_dim": 16, "n_bins": 16}
+  ],
+  "transfer_learning_rates": [0.00003, 0.0001],
+  "models": ["Local12_TabM", "Transfer12_TabM", "Enriched_NoHistory_TabM", "Enriched_History_TabM", "Enriched_History_TabICLv2"],
+  "tabicl_n_estimators": 8,
+  "bootstrap_replicates": 1000,
+  "feature_permutation_repeats": 5,
+  "sample_rule": "Exactly same6119 baseline2018 age65+ participants and2020 followup fall endpoint as v1. No performance-based person exclusion; no2020 predictor enters updated models.",
+  "selection": "Five outer community folds. Within each outer training set, disjoint communities provide fit, validation and calibration. Hyperparameters, epoch and model-family selection use inner validation AUROC only. Refit on fit+validation; calibrate and set thresholds using separate calibration communities; predict outer test once. Primary improved result concatenates outer predictions from the family chosen using inner scores in each fold.",
+  "scope": "Exploratory local model updating/development with grouped nested internal validation after full v1 external results were already seen. This is not a new untouched independent external validation. Preserve original v1 results and cohort.",
+  "metric_rule": "Primary ranking metric AUROC; also AUPRC, Brier, calibration, and calibration-only thresholds for80% specificity or80% sensitivity. Accuracy alone is not a suitable optimization objective."
+}

@@ -1,0 +1,5 @@
+method,n_matched,schema_pass_rate,schema_pass_rate_design_weighted,gold_standard_available,semantic_accuracy,mean_generation_seconds_per_record,raw_strict_json_fraction,all_nonunknown_fields_have_literal_support_rate,unsupported_field_count,accepted_fields_mean
+original_free_generation,1200,0.7075,0.7072110369785627,False,,,,,,
+free_matched,1200,0.8116666666666666,0.8180645523063125,False,,0.1999632110833348,0.0133333333333333,,,
+constrained,1200,1,1,False,,0.1951845675833222,1,,,
+evidence,1200,1,1,False,,0.5436866915833768,1,0.7216666666666667,379,1.268333333333333

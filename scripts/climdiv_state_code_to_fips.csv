@@ -1,0 +1,61 @@
+climdiv_state_code,climdiv_name,state_fips,note
+001,Alabama,01,state_exact_noaa_table
+002,Arizona,04,state_exact_noaa_table
+003,Arkansas,05,state_exact_noaa_table
+004,California,06,state_exact_noaa_table
+005,Colorado,08,state_exact_noaa_table
+006,Connecticut,09,state_exact_noaa_table
+007,Delaware,10,state_exact_noaa_table
+008,Florida,12,state_exact_noaa_table
+009,Georgia,13,state_exact_noaa_table
+010,Idaho,16,state_exact_noaa_table
+011,Illinois,17,state_exact_noaa_table
+012,Indiana,18,state_exact_noaa_table
+013,Iowa,19,state_exact_noaa_table
+014,Kansas,20,state_exact_noaa_table
+015,Kentucky,21,state_exact_noaa_table
+016,Louisiana,22,state_exact_noaa_table
+017,Maine,23,state_exact_noaa_table
+018,Maryland,24,state_exact_noaa_table
+019,Massachusetts,25,state_exact_noaa_table
+020,Michigan,26,state_exact_noaa_table
+021,Minnesota,27,state_exact_noaa_table
+022,Mississippi,28,state_exact_noaa_table
+023,Missouri,29,state_exact_noaa_table
+024,Montana,30,state_exact_noaa_table
+025,Nebraska,31,state_exact_noaa_table
+026,Nevada,32,state_exact_noaa_table
+027,New Hampshire,33,state_exact_noaa_table
+028,New Jersey,34,state_exact_noaa_table
+029,New Mexico,35,state_exact_noaa_table
+030,New York,36,state_exact_noaa_table
+031,North Carolina,37,state_exact_noaa_table
+032,North Dakota,38,state_exact_noaa_table
+033,Ohio,39,state_exact_noaa_table
+034,Oklahoma,40,state_exact_noaa_table
+035,Oregon,41,state_exact_noaa_table
+036,Pennsylvania,42,state_exact_noaa_table
+037,Rhode Island,44,state_exact_noaa_table
+038,South Carolina,45,state_exact_noaa_table
+039,South Dakota,46,state_exact_noaa_table
+040,Tennessee,47,state_exact_noaa_table
+041,Texas,48,state_exact_noaa_table
+042,Utah,49,state_exact_noaa_table
+043,Vermont,50,state_exact_noaa_table
+044,Virginia,51,state_exact_noaa_table
+045,Washington,53,state_exact_noaa_table
+046,West Virginia,54,state_exact_noaa_table
+047,Wisconsin,55,state_exact_noaa_table
+048,Wyoming,56,state_exact_noaa_table
+049,Hawaii,15,state_exact_noaa_table
+050,Alaska,02,state_exact_noaa_table
+101,Northeast Region,,region_or_national
+102,East North Central Region,,region_or_national
+103,Central Region,,region_or_national
+104,Southeast Region,,region_or_national
+105,West North Central Region,,region_or_national
+106,South Region,,region_or_national
+107,Southwest Region,,region_or_national
+108,Northwest Region,,region_or_national
+109,West Region,,region_or_national
+110,National,,region_or_national

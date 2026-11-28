@@ -1,0 +1,13 @@
+method,field,n,nonunknown_fraction,unknown_is_not_negative
+free_matched,exercise_context,1200,0.8083333333333333,True
+free_matched,mechanism,1200,0.8008333333333333,True
+free_matched,heat,1200,0.0083333333333333,True
+free_matched,ebike,1200,0.03,True
+constrained,exercise_context,1200,0.9958333333333332,True
+constrained,mechanism,1200,0.8908333333333334,True
+constrained,heat,1200,0.0141666666666666,True
+constrained,ebike,1200,0.0258333333333333,True
+evidence,exercise_context,1200,0.7075,True
+evidence,mechanism,1200,0.8425,True
+evidence,heat,1200,0.0141666666666666,True
+evidence,ebike,1200,0.02,True

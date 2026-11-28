@@ -1,0 +1,40 @@
+{
+  "seed": 20261108,
+  "device": "cuda:0",
+  "threads": 6,
+  "feature_sets": ["compact9", "clinical_detail"],
+  "methods": ["TabM", "TabM_PLE", "FT_Transformer", "TabM_PLE_GroupDRO", "TabICLv2"],
+  "outer_folds": 5,
+  "neural": {
+    "max_epochs": 80,
+    "patience": 10,
+    "batch_size": 1024,
+    "predict_batch_size": 4096,
+    "inner_validation_state_fraction": 0.20,
+    "refit_seeds": [20261108, 20261109, 20261110],
+    "hpo_trials": [
+      {"width": 128, "blocks": 2, "dropout": 0.15, "lr": 0.0003, "weight_decay": 0.0001, "ensemble_k": 16, "embedding_dim": 16, "n_bins": 24},
+      {"width": 256, "blocks": 2, "dropout": 0.25, "lr": 0.0001, "weight_decay": 0.001, "ensemble_k": 16, "embedding_dim": 16, "n_bins": 32},
+      {"width": 128, "blocks": 3, "dropout": 0.05, "lr": 0.0001, "weight_decay": 0.00001, "ensemble_k": 32, "embedding_dim": 24, "n_bins": 48}
+    ],
+    "group_dro_mix": 0.25,
+    "group_dro_eta": 0.01,
+    "gradient_clip": 1.0,
+    "amp_dtype": "bfloat16"
+  },
+  "tabicl": {
+    "repo": "jingang/TabICL",
+    "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+    "context_candidates": [8192, 32768],
+    "context_sampling": "survey_weighted_without_replacement",
+    "n_estimators": 8,
+    "ensemble_batch_size": 1,
+    "query_batch_size": 4096,
+    "kv_cache": true,
+    "use_amp": true,
+    "max_fold_seconds": 7200
+  },
+  "bootstrap_replicates": 500,
+  "expert_evaluation_enabled": false,
+  "figure_parameters": "../config.json -> figure"
+}

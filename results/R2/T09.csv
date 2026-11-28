@@ -1,0 +1,45 @@
+definition,scene,exclude2020,annual_change_pct,lcl,ucl,n_years,method,p
+legacy_primary,All,False,5.003126229037562,-5.211714477570249,16.31876720950075,7,design-variance WLS annual log population rates; t CI,0.2747136818208676
+legacy_primary,All,True,4.605954945836546,-7.420729786082745,18.19498884411638,6,design-variance WLS annual log population rates; t CI,0.3638656812703475
+legacy_primary,Cycling,False,1.839279965745766,-9.211421634420708,14.23506272099089,7,design-variance WLS annual log population rates; t CI,0.70023653857549
+legacy_primary,Cycling,True,2.74997353506244,-10.42586028995041,17.86389571399421,6,design-variance WLS annual log population rates; t CI,0.612302032744311
+legacy_primary,Exercise equipment,False,11.30003873801173,-0.1265131593174419,24.03390544323017,7,design-variance WLS annual log population rates; t CI,0.0518596310893593
+legacy_primary,Exercise equipment,True,10.05517947946697,-4.457559118205251,26.77237904401929,6,design-variance WLS annual log population rates; t CI,0.1331042292937236
+legacy_primary,Other exercise / dance,False,9.01229794756137,-1.639541153014122,20.81766639879855,7,design-variance WLS annual log population rates; t CI,0.0834719555623548
+legacy_primary,Other exercise / dance,True,8.069634884704948,-4.230520386906028,21.94956087572426,6,design-variance WLS annual log population rates; t CI,0.1491263948778058
+legacy_primary,Other sports,False,2.891364475016066,-4.45545845357433,10.80311561688209,7,design-variance WLS annual log population rates; t CI,0.3680507823555378
+legacy_primary,Other sports,True,2.36592288690373,-6.085728075198276,11.57816542386663,6,design-variance WLS annual log population rates; t CI,0.4931148739342961
+legacy_primary,Walking / running,False,4.003999746096526,-5.384046641813045,14.32355305068735,7,design-variance WLS annual log population rates; t CI,0.3348572675344274
+legacy_primary,Walking / running,True,4.288757738903817,-6.743556992489763,16.62620447412819,6,design-variance WLS annual log population rates; t CI,0.3559299143241713
+legacy_primary,Water sports,False,7.720187506749197,-17.41037478160886,40.49753544474611,5,design-variance WLS annual log population rates; t CI,0.4386194369336836
+legacy_primary,Water sports,True,7.720187506749197,-17.41037478160886,40.49753544474611,5,design-variance WLS annual log population rates; t CI,0.4386194369336836
+primary,All,False,6.26514707874614,-4.44962241480903,18.18144280591208,7,design-variance WLS annual log population rates; t CI,0.2015884247249644
+primary,All,True,5.971013223846692,-6.699736455163125,20.36252864700656,6,design-variance WLS annual log population rates; t CI,0.2747190625912354
+primary,Cycling,False,4.681014455451471,-6.570076237168365,17.28699271166274,7,design-variance WLS annual log population rates; t CI,0.3484358559973891
+primary,Cycling,True,5.766349381779714,-7.679177708247542,21.17007175474486,6,design-variance WLS annual log population rates; t CI,0.3161268855794282
+primary,Exercise equipment,False,11.30003873801173,-0.1265131593174419,24.03390544323017,7,design-variance WLS annual log population rates; t CI,0.0518596310893593
+primary,Exercise equipment,True,10.05517947946697,-4.457559118205251,26.77237904401929,6,design-variance WLS annual log population rates; t CI,0.1331042292937236
+primary,Other exercise / dance,False,9.01229794756137,-1.639541153014122,20.81766639879855,7,design-variance WLS annual log population rates; t CI,0.0834719555623548
+primary,Other exercise / dance,True,8.069634884704948,-4.230520386906028,21.94956087572426,6,design-variance WLS annual log population rates; t CI,0.1491263948778058
+primary,Other sports,False,6.193393902280659,-2.428400087627592,15.57704207589788,7,design-variance WLS annual log population rates; t CI,0.1277059661486465
+primary,Other sports,True,7.049930376901637,-3.20667203612117,18.39336279434461,6,design-variance WLS annual log population rates; t CI,0.1335915961871423
+primary,Walking / running,False,4.003999746096526,-5.384046641813045,14.32355305068735,7,design-variance WLS annual log population rates; t CI,0.3348572675344274
+primary,Walking / running,True,4.288757738903817,-6.743556992489763,16.62620447412819,6,design-variance WLS annual log population rates; t CI,0.3559299143241713
+primary,Water sports,False,7.720187506749197,-17.41037478160886,40.49753544474611,5,design-variance WLS annual log population rates; t CI,0.4386194369336836
+primary,Water sports,True,7.720187506749197,-17.41037478160886,40.49753544474611,5,design-variance WLS annual log population rates; t CI,0.4386194369336836
+sensitivity_union,All,False,6.167909952074089,-1.582828739043715,14.52904974991241,7,design-variance WLS annual log population rates; t CI,0.0981667691535282
+sensitivity_union,All,True,5.801702051858761,-3.330890536350705,15.79707539645433,6,design-variance WLS annual log population rates; t CI,0.1578424153106085
+sensitivity_union,Cycling,False,4.681014455451471,-6.570076237168365,17.28699271166274,7,design-variance WLS annual log population rates; t CI,0.3484358559973891
+sensitivity_union,Cycling,True,5.766349381779714,-7.679177708247542,21.17007175474486,6,design-variance WLS annual log population rates; t CI,0.3161268855794282
+sensitivity_union,Exercise equipment,False,11.30003873801173,-0.1265131593174419,24.03390544323017,7,design-variance WLS annual log population rates; t CI,0.0518596310893593
+sensitivity_union,Exercise equipment,True,10.05517947946697,-4.457559118205251,26.77237904401929,6,design-variance WLS annual log population rates; t CI,0.1331042292937236
+sensitivity_union,Gardening,False,6.140775948334164,-0.4656332021323368,13.18567326391855,7,design-variance WLS annual log population rates; t CI,0.062861368747268
+sensitivity_union,Gardening,True,5.333463453760261,-2.772747679767908,14.11552068365767,6,design-variance WLS annual log population rates; t CI,0.1459781434361542
+sensitivity_union,Other exercise / dance,False,9.01229794756137,-1.639541153014122,20.81766639879855,7,design-variance WLS annual log population rates; t CI,0.0834719555623548
+sensitivity_union,Other exercise / dance,True,8.069634884704948,-4.230520386906028,21.94956087572426,6,design-variance WLS annual log population rates; t CI,0.1491263948778058
+sensitivity_union,Other sports,False,5.775385391218044,-0.7427907126332371,12.7216071758401,7,design-variance WLS annual log population rates; t CI,0.0725063056880936
+sensitivity_union,Other sports,True,5.336048995683777,-2.297960796853533,13.5665469064617,6,design-variance WLS annual log population rates; t CI,0.1274916812621649
+sensitivity_union,Walking / running,False,4.003999746096526,-5.384046641813045,14.32355305068735,7,design-variance WLS annual log population rates; t CI,0.3348572675344274
+sensitivity_union,Walking / running,True,4.288757738903817,-6.743556992489763,16.62620447412819,6,design-variance WLS annual log population rates; t CI,0.3559299143241713
+sensitivity_union,Water sports,False,7.720187506749197,-17.41037478160886,40.49753544474611,5,design-variance WLS annual log population rates; t CI,0.4386194369336836
+sensitivity_union,Water sports,True,7.720187506749197,-17.41037478160886,40.49753544474611,5,design-variance WLS annual log population rates; t CI,0.4386194369336836

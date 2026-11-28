@@ -1,0 +1,25 @@
+dataset,system,version,n,token_limit_fraction
+challenge,Agent without router,Final system,120,0
+challenge,Agent without router,Raw model,120,0
+challenge,Base LLM,Final system,120,0
+challenge,Base LLM,Raw model,120,0
+challenge,Full agent,Final system,120,0.0083333333333333
+challenge,Full agent,Raw model,120,0.0083333333333333
+challenge,RAG only,Final system,120,0
+challenge,RAG only,Raw model,120,0
+challenge,Static guideline,Final system,120,0
+challenge,Static guideline,Raw model,120,0
+main,Agent without R3,Final system,300,0.0033333333333333
+main,Agent without R3,Raw model,300,0.0033333333333333
+main,Agent without R4,Final system,300,0
+main,Agent without R4,Raw model,300,0
+main,Agent without router,Final system,300,0
+main,Agent without router,Raw model,300,0
+main,Base LLM,Final system,300,0
+main,Base LLM,Raw model,300,0
+main,Full agent,Final system,300,0
+main,Full agent,Raw model,300,0
+main,RAG only,Final system,300,0
+main,RAG only,Raw model,300,0
+main,Static guideline,Final system,300,0
+main,Static guideline,Raw model,300,0

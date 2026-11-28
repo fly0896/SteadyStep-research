@@ -1,0 +1,49 @@
+state_fips,annual_normal_C,annual_precip_mm,climate_group,noaa_region,state_name,wet_background
+1,17.58862687077376,1443.729,Warmer,Southeast,Alabama,True
+4,16.18652083738803,293.4586666666667,Warmer,Southwest,Arizona,False
+5,16.16239868253612,1332.302333333333,Warmer,South,Arkansas,True
+6,15.03120762282606,562.4773333333334,Warmer,West,California,False
+8,7.927930231803777,456.8943333333333,Cooler,Southwest,Colorado,False
+9,10.00758264590663,1238.177,Intermediate,Northeast,Connecticut,True
+10,13.47916363999301,1166.301,Warmer,Northeast,Delaware,True
+12,21.91717303939916,1381.882666666667,Warmer,Southeast,Florida,True
+13,17.92163281682761,1279.387666666666,Warmer,Southeast,Georgia,True
+16,6.659292594256057,600.2853333333334,Cooler,Northwest,Idaho,False
+17,11.51511294508072,1034.723666666666,Intermediate,Central,Illinois,False
+18,11.3599282206752,1108.117666666666,Intermediate,Central,Indiana,True
+19,9.110298632632183,902.3756666666668,Cooler,East North Central,Iowa,False
+20,12.85636789430347,736.2976666666667,Intermediate,South,Kansas,False
+21,13.56393823889014,1279.699333333333,Warmer,Central,Kentucky,True
+22,19.55048868428275,1516.719333333334,Warmer,South,Louisiana,True
+23,5.498237048681289,1156.651666666667,Cooler,Northeast,Maine,True
+24,13.05919083763755,1148.025666666667,Intermediate,Northeast,Maryland,True
+25,9.360463310627043,1235.746,Intermediate,Northeast,Massachusetts,True
+26,7.386152426578835,861.1856666666666,Cooler,East North Central,Michigan,False
+27,5.435409182324026,725.348,Cooler,East North Central,Minnesota,False
+28,17.91252530379021,1486.011666666666,Warmer,South,Mississippi,True
+29,12.95950880804451,1103.4,Intermediate,Central,Missouri,False
+30,5.916575040546947,480.4143333333333,Cooler,West North Central,Montana,False
+31,9.742370254759589,614.3343333333333,Intermediate,West North Central,Nebraska,False
+32,10.61676742271128,256.116,Intermediate,West,Nevada,False
+33,6.752637502807096,1215.664,Cooler,Northeast,New Hampshire,True
+34,12.02433881777578,1208.406333333333,Intermediate,Northeast,New Jersey,True
+35,12.51246991291763,347.3796666666667,Intermediate,Southwest,New Mexico,False
+36,7.843252558824263,1106.046333333333,Cooler,Northeast,New York,True
+37,15.35029751727924,1289.454333333333,Warmer,Southeast,North Carolina,True
+38,5.06338712478479,478.316,Cooler,West North Central,North Dakota,False
+39,10.97282777653018,1043.653,Intermediate,Central,Ohio,False
+40,15.76588747411233,923.359,Warmer,South,Oklahoma,False
+41,8.870623948898372,814.3663333333334,Cooler,Northwest,Oregon,False
+42,9.751136292636676,1143.659333333333,Intermediate,Northeast,Pennsylvania,True
+44,10.41473051376101,1247.064666666667,Intermediate,Northeast,Rhode Island,True
+45,17.46273421164259,1225.670666666667,Warmer,Southeast,South Carolina,True
+46,7.645577687950695,539.2043333333334,Cooler,West North Central,South Dakota,False
+47,14.72859659405644,1399.593,Warmer,Central,Tennessee,True
+48,18.80099700326871,724.5273333333333,Warmer,South,Texas,False
+49,9.598558270329615,342.433,Intermediate,Southwest,Utah,False
+50,6.194493966614268,1168.897666666667,Cooler,Northeast,Vermont,True
+51,13.36654082391396,1163.802,Warmer,Southeast,Virginia,True
+53,8.528069680864336,1095.607,Cooler,Northwest,Washington,False
+54,11.50928947526012,1195.038666666667,Intermediate,Central,West Virginia,True
+55,6.638854599895201,864.9259999999999,Cooler,East North Central,Wisconsin,False
+56,5.75103498515358,406.149,Cooler,West North Central,Wyoming,False

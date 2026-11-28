@@ -1,0 +1,141 @@
+{
+  "seed": 20261109,
+  "threads": 6,
+  "device": "cuda:0",
+  "normal_period": [
+    1991,
+    2020
+  ],
+  "development_years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "replication_year": 2025,
+  "climate_group_rule": "Terciles of state1991-2020 annual mean temperature across48states, independent of BRFSS outcomes",
+  "normal_download_workers": 6,
+  "anomaly_contrasts_C": [
+    -2,
+    2
+  ],
+  "absolute_contrasts_C": [
+    [
+      20,
+      10
+    ],
+    [
+      20,
+      25
+    ],
+    [
+      20,
+      30
+    ]
+  ],
+  "support_quantiles": [
+    0.025,
+    0.975
+  ],
+  "support_min_n": 200,
+  "support_min_states": 5,
+  "support_neighbourhood_C": 0.5,
+  "primary_analysis": "Relative30day temperature by external thermal-background group; general exercise participation",
+  "secondary_analyses": [
+    "absolute_temperature_by_climate",
+    "disease_and_mobility_interactions",
+    "2023_activity_composition",
+    "2023_strength_frequency"
+  ],
+  "alpha": 0.05,
+  "figure_parameters": "This config.json -> figure (all v5 figures; overrides original parent defaults)",
+  "expert_evaluation_enabled": false,
+  "figure": {
+    "width_mm": 190,
+    "height_mm": 125,
+    "dpi": 600,
+    "font_family": "Arial",
+    "font_size": 8,
+    "label_size": 8,
+    "title_size": 9,
+    "panel_label_size": 12,
+    "line_width": 1.25,
+    "axis_width": 0.65,
+    "marker_size": 4,
+    "ci_alpha": 0.12,
+    "grid_alpha": 0.15,
+    "background": "#FFFFFF",
+    "foreground": "#222222",
+    "palette": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#6A51A3",
+      "#7F7F7F"
+    ],
+    "formats": [
+      "pdf",
+      "png"
+    ],
+    "pdf_fonttype": 42,
+    "left": 0.12,
+    "right": 0.97,
+    "bottom": 0.16,
+    "top": 0.9,
+    "wspace": 0.45,
+    "hspace": 0.5,
+    "note_size": 6.1,
+    "heights_mm": {
+      "background": 125,
+      "responses": 165,
+      "composition": 120,
+      "changes": 125
+    },
+    "odds_ratio_ticks": [
+      0.25,
+      0.5,
+      0.75,
+      1,
+      1.5,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "layouts": {
+      "background": {
+        "left": 0.11,
+        "right": 0.97,
+        "top": 0.85,
+        "bottom": 0.22,
+        "wspace": 0.85
+      },
+      "responses": {
+        "left": 0.1,
+        "right": 0.98,
+        "top": 0.91,
+        "bottom": 0.16,
+        "wspace": 0.42,
+        "hspace": 0.65
+      },
+      "composition": {
+        "left": 0.1,
+        "right": 0.98,
+        "top": 0.7,
+        "bottom": 0.26,
+        "wspace": 0.35
+      },
+      "changes": {
+        "left": 0.28,
+        "right": 0.98,
+        "top": 0.81,
+        "bottom": 0.25,
+        "wspace": 0.38
+      }
+    }
+  }
+}

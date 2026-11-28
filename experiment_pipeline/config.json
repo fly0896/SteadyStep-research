@@ -1,0 +1,75 @@
+{
+  "seed": 20261107,
+  "data_dir": "../data-local/us",
+  "device": "cuda:0",
+  "human_evaluation": {
+    "enabled": false,
+    "prepare_expert_packets": false
+  },
+  "analysis": {
+    "min_age": 65,
+    "bootstrap_replicates": 500,
+    "cv_folds": 5,
+    "dlnm_lag_days": 3,
+    "dlnm_time_df_per_year": 7,
+    "sparse_daily_threshold": 5,
+    "dlnm_min_total_cases": 200,
+    "neiss_cv_max": 0.33,
+    "neiss_min_cases": 20,
+    "neiss_min_weighted": 1200,
+    "xgb_trees": 600,
+    "xgb_depth": 3,
+    "xgb_learning_rate": 0.035,
+    "threads": 6
+  },
+  "llm": {
+    "repo": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "batch_size": 8,
+    "classification_tokens": 90,
+    "response_tokens": 320,
+    "max_input_tokens": 4096,
+    "personas": 300,
+    "red_flags": 60,
+    "turns_per_literacy": 100,
+    "classify_all_neiss": true
+  },
+  "figure": {
+    "width_mm": 190,
+    "height_mm": 125,
+    "dpi": 600,
+    "font_family": "Arial",
+    "font_size": 8,
+    "label_size": 9,
+    "title_size": 10,
+    "panel_label_size": 12,
+    "line_width": 1.25,
+    "axis_width": 0.65,
+    "marker_size": 4,
+    "ci_alpha": 0.16,
+    "grid_alpha": 0.25,
+    "background": "#FFFFFF",
+    "foreground": "#222222",
+    "palette": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#6A51A3",
+      "#7F7F7F"
+    ],
+    "formats": [
+      "pdf",
+      "png"
+    ],
+    "pdf_fonttype": 42,
+    "left": 0.12,
+    "right": 0.97,
+    "bottom": 0.16,
+    "top": 0.9,
+    "wspace": 0.45,
+    "hspace": 0.5
+  }
+}

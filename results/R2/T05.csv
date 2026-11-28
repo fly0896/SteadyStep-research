@@ -1,0 +1,15 @@
+scene,exclude2020,annual_change_pct,lcl,ucl,n_years,method
+All,False,6.203481043063923,-4.471754390788014,18.07166889472074,7,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence
+All,True,5.902845891212904,-6.722217000275435,20.23669953531279,6,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence
+Cycling,False,4.74143900456503,-6.480373833242557,17.30980430978984,7,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence
+Cycling,True,5.805122601413718,-7.599775286157703,21.15472666186198,6,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence
+Exercise equipment,False,11.23355906513964,-0.1010046155858648,23.8541450260498,7,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence
+Exercise equipment,True,10.00562219927528,-4.406736444346419,26.59089631775621,6,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence
+Other exercise / dance,False,8.955574800872999,-1.656000405403771,20.71216677301918,7,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence
+Other exercise / dance,True,8.023339105686805,-4.234763472017064,21.85049830825061,6,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence
+Other sports,False,6.112286537784762,-2.468700686342737,15.44824516349112,7,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence
+Other sports,True,6.925249502384964,-3.282676277144217,18.21055981561948,6,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence
+Walking / running,False,3.857316224072302,-5.494939132028981,14.13507418757276,7,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence
+Walking / running,True,4.128738588061828,-6.856672926493693,16.40977985877682,6,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence
+Water sports,False,7.618324529914202,-17.47713294180798,40.34538773912145,5,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence
+Water sports,True,7.618324529914202,-17.47713294180798,40.34538773912145,5,Age-sex standardized design-variance WLS; annual points; not exercise-exposure incidence

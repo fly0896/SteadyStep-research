@@ -1,0 +1,3 @@
+metric,delta_weather_minus_calendar,lcl,ucl,point_error_reduction_percent,bootstrap
+MAE,-2.398018079585526,-5.043628767264662,-1.215374825257246,37.40823620573427,"Paired7-consecutive-day moving blocks,2000replicates; conditional on fitted models"
+RMSE,-5.944493892741304,-10.44334023559989,-1.743821835637303,34.38114820247213,"Paired7-consecutive-day moving blocks,2000replicates; conditional on fitted models"

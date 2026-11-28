@@ -1,0 +1,11 @@
+{
+  "output_directory": "R6_CHARLS外部验证与改进_v3",
+  "v1_directory": "R4_CHARLS外部验证_v1",
+  "v2_directory": "R4_CHARLS精度诊断与改进_v2",
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 20261112,
+  "allocation_fractions": [0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.40, 0.50],
+  "primary_allocation_fraction_for_exploratory_description": 0.20,
+  "models": ["Frozen12_original", "Nested_selected"],
+  "scope": "Post hoc secondary analysis after all existing CHARLS outcomes/results were available. Frozen-source external validation and target-updated nested community validation are reported separately. No new independent holdout, training, human-use study, or intervention-effect estimate."
+}

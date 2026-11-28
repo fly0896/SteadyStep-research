@@ -1,0 +1,23 @@
+{
+  "seed": 20261108,
+  "device": "cuda:0",
+  "threads": 6,
+  "expert_evaluation_enabled": false,
+  "outer_folds": 5,
+  "bootstrap_replicates": 500,
+  "r2": {"matched_comparison_n": 1200, "batch_size": 8, "max_tokens": 320, "all_evidence_extraction": true},
+  "r3": {"windows": [30, 28, 31], "lag_days": [3, 7], "penalties": [0.1, 1.0, 10.0], "design_replicates": 200, "conditional_time_strata": "year_month_weekday"},
+  "r4": {
+    "jobs": {"TabR": ["compact9", "clinical_detail"], "TabM_PLE_control": ["clinical_detail"], "TabM_PLE_Masked": ["clinical_detail"], "SCARF_MLP": ["clinical_detail"], "MLP_control": ["clinical_detail"], "TabM_PLE_Multitask": ["clinical_detail"]},
+    "max_epochs": 80, "patience": 10, "batch_size": 512, "predict_batch_size": 1024,
+    "refit_seeds": [20261108, 20261109, 20261110],
+    "hpo_trials": [
+      {"width": 128, "blocks": 2, "dropout": 0.15, "lr": 0.0003, "weight_decay": 0.0001, "ensemble_k": 16, "embedding_dim": 16, "n_bins": 24, "context_size": 32},
+      {"width": 256, "blocks": 2, "dropout": 0.25, "lr": 0.0001, "weight_decay": 0.001, "ensemble_k": 16, "embedding_dim": 16, "n_bins": 32, "context_size": 64},
+      {"width": 128, "blocks": 3, "dropout": 0.05, "lr": 0.0001, "weight_decay": 0.00001, "ensemble_k": 32, "embedding_dim": 24, "n_bins": 48, "context_size": 32}
+    ],
+    "mask_probability": 0.25, "auxiliary_loss_weight": 0.25,
+    "scarf_pretrain_epochs": 20, "scarf_corruption_rate": 0.3, "scarf_temperature": 0.5
+  },
+  "figure_parameters": "../config.json -> figure (190mm, Arial, 600dpi, PDF/PNG)"
+}

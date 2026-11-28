@@ -1,0 +1,35 @@
+{
+  "width_mm": 190,
+  "height_mm": 96,
+  "dpi": 600,
+  "font_family": "Arial",
+  "font_size": 8,
+  "tick_size": 7,
+  "legend_size": 6.8,
+  "panel_letter_size": 11,
+  "line_width": 1.6,
+  "marker_size": 4,
+  "error_line_width": 1.0,
+  "error_capsize": 2.5,
+  "confidence_alpha": 0.13,
+  "spine_width": 0.65,
+  "grid_width": 0.45,
+  "grid_alpha": 0.4,
+  "colors": {
+    "Frozen12_original": "#356A8A",
+    "Nested_selected": "#3D8770",
+    "reference": "#8D969C",
+    "text": "#27343D",
+    "grid": "#D7DDE0"
+  },
+  "legend_labels": {
+    "Frozen12_original": "Frozen source model (external)",
+    "Nested_selected": "Target update (nested community CV)"
+  },
+  "labels": {
+    "allocation_x": "Population selected for assessment (%)",
+    "allocation_y": "Follow-up fall cases captured (%)",
+    "strata_x": "Within-model risk quintile (low to high)",
+    "strata_y": "Observed follow-up fall proportion (%)"
+  }
+}

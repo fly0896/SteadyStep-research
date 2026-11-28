@@ -1,0 +1,19 @@
+{
+  "width_mm": 190,
+  "dpi": 600,
+  "font_family": "Arial",
+  "font_size": 8,
+  "label_size": 8,
+  "tick_size": 7,
+  "legend_size": 7,
+  "note_size": 6.7,
+  "title_size": 9,
+  "panel_letter_size": 11,
+  "line_width": 1.5,
+  "axes_width": 0.7,
+  "marker_size": 4,
+  "colors": {"source": "#356A8A", "external": "#3D8770", "retrospective": "#C28A3D", "updated": "#AA5D75", "reference": "#8D969C", "text": "#27343D", "light": "#F2F5F6"},
+  "height_mm": {"flow": 100, "performance": 145, "subgroups": 110, "recalibration": 90},
+  "confidence_alpha": 0.13,
+  "plot_note": "English figure labels for Arial embedding; Chinese descriptions in report. PDF is vector; PNG has600dpi metadata."
+}

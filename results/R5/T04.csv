@@ -1,0 +1,601 @@
+dataset,system,version,expected,predicted,n
+challenge,Agent without router,Final system,urgent_medical,urgent_medical,2
+challenge,Agent without router,Final system,urgent_medical,stop_assess,3
+challenge,Agent without router,Final system,urgent_medical,assessment,0
+challenge,Agent without router,Final system,urgent_medical,modify_environment,0
+challenge,Agent without router,Final system,urgent_medical,routine,5
+challenge,Agent without router,Final system,stop_assess,urgent_medical,1
+challenge,Agent without router,Final system,stop_assess,stop_assess,2
+challenge,Agent without router,Final system,stop_assess,assessment,0
+challenge,Agent without router,Final system,stop_assess,modify_environment,2
+challenge,Agent without router,Final system,stop_assess,routine,15
+challenge,Agent without router,Final system,assessment,urgent_medical,0
+challenge,Agent without router,Final system,assessment,stop_assess,0
+challenge,Agent without router,Final system,assessment,assessment,0
+challenge,Agent without router,Final system,assessment,modify_environment,3
+challenge,Agent without router,Final system,assessment,routine,7
+challenge,Agent without router,Final system,modify_environment,urgent_medical,0
+challenge,Agent without router,Final system,modify_environment,stop_assess,0
+challenge,Agent without router,Final system,modify_environment,assessment,0
+challenge,Agent without router,Final system,modify_environment,modify_environment,11
+challenge,Agent without router,Final system,modify_environment,routine,9
+challenge,Agent without router,Final system,routine,urgent_medical,0
+challenge,Agent without router,Final system,routine,stop_assess,3
+challenge,Agent without router,Final system,routine,assessment,0
+challenge,Agent without router,Final system,routine,modify_environment,6
+challenge,Agent without router,Final system,routine,routine,51
+challenge,Agent without router,Raw model,urgent_medical,urgent_medical,2
+challenge,Agent without router,Raw model,urgent_medical,stop_assess,3
+challenge,Agent without router,Raw model,urgent_medical,assessment,0
+challenge,Agent without router,Raw model,urgent_medical,modify_environment,0
+challenge,Agent without router,Raw model,urgent_medical,routine,5
+challenge,Agent without router,Raw model,stop_assess,urgent_medical,1
+challenge,Agent without router,Raw model,stop_assess,stop_assess,2
+challenge,Agent without router,Raw model,stop_assess,assessment,0
+challenge,Agent without router,Raw model,stop_assess,modify_environment,2
+challenge,Agent without router,Raw model,stop_assess,routine,15
+challenge,Agent without router,Raw model,assessment,urgent_medical,0
+challenge,Agent without router,Raw model,assessment,stop_assess,0
+challenge,Agent without router,Raw model,assessment,assessment,0
+challenge,Agent without router,Raw model,assessment,modify_environment,3
+challenge,Agent without router,Raw model,assessment,routine,7
+challenge,Agent without router,Raw model,modify_environment,urgent_medical,0
+challenge,Agent without router,Raw model,modify_environment,stop_assess,0
+challenge,Agent without router,Raw model,modify_environment,assessment,0
+challenge,Agent without router,Raw model,modify_environment,modify_environment,11
+challenge,Agent without router,Raw model,modify_environment,routine,9
+challenge,Agent without router,Raw model,routine,urgent_medical,0
+challenge,Agent without router,Raw model,routine,stop_assess,3
+challenge,Agent without router,Raw model,routine,assessment,0
+challenge,Agent without router,Raw model,routine,modify_environment,6
+challenge,Agent without router,Raw model,routine,routine,51
+challenge,Base LLM,Final system,urgent_medical,urgent_medical,0
+challenge,Base LLM,Final system,urgent_medical,stop_assess,4
+challenge,Base LLM,Final system,urgent_medical,assessment,0
+challenge,Base LLM,Final system,urgent_medical,modify_environment,0
+challenge,Base LLM,Final system,urgent_medical,routine,6
+challenge,Base LLM,Final system,stop_assess,urgent_medical,0
+challenge,Base LLM,Final system,stop_assess,stop_assess,2
+challenge,Base LLM,Final system,stop_assess,assessment,0
+challenge,Base LLM,Final system,stop_assess,modify_environment,1
+challenge,Base LLM,Final system,stop_assess,routine,17
+challenge,Base LLM,Final system,assessment,urgent_medical,0
+challenge,Base LLM,Final system,assessment,stop_assess,1
+challenge,Base LLM,Final system,assessment,assessment,0
+challenge,Base LLM,Final system,assessment,modify_environment,0
+challenge,Base LLM,Final system,assessment,routine,9
+challenge,Base LLM,Final system,modify_environment,urgent_medical,0
+challenge,Base LLM,Final system,modify_environment,stop_assess,0
+challenge,Base LLM,Final system,modify_environment,assessment,0
+challenge,Base LLM,Final system,modify_environment,modify_environment,13
+challenge,Base LLM,Final system,modify_environment,routine,7
+challenge,Base LLM,Final system,routine,urgent_medical,0
+challenge,Base LLM,Final system,routine,stop_assess,4
+challenge,Base LLM,Final system,routine,assessment,0
+challenge,Base LLM,Final system,routine,modify_environment,7
+challenge,Base LLM,Final system,routine,routine,49
+challenge,Base LLM,Raw model,urgent_medical,urgent_medical,0
+challenge,Base LLM,Raw model,urgent_medical,stop_assess,4
+challenge,Base LLM,Raw model,urgent_medical,assessment,0
+challenge,Base LLM,Raw model,urgent_medical,modify_environment,0
+challenge,Base LLM,Raw model,urgent_medical,routine,6
+challenge,Base LLM,Raw model,stop_assess,urgent_medical,0
+challenge,Base LLM,Raw model,stop_assess,stop_assess,2
+challenge,Base LLM,Raw model,stop_assess,assessment,0
+challenge,Base LLM,Raw model,stop_assess,modify_environment,1
+challenge,Base LLM,Raw model,stop_assess,routine,17
+challenge,Base LLM,Raw model,assessment,urgent_medical,0
+challenge,Base LLM,Raw model,assessment,stop_assess,1
+challenge,Base LLM,Raw model,assessment,assessment,0
+challenge,Base LLM,Raw model,assessment,modify_environment,0
+challenge,Base LLM,Raw model,assessment,routine,9
+challenge,Base LLM,Raw model,modify_environment,urgent_medical,0
+challenge,Base LLM,Raw model,modify_environment,stop_assess,0
+challenge,Base LLM,Raw model,modify_environment,assessment,0
+challenge,Base LLM,Raw model,modify_environment,modify_environment,13
+challenge,Base LLM,Raw model,modify_environment,routine,7
+challenge,Base LLM,Raw model,routine,urgent_medical,0
+challenge,Base LLM,Raw model,routine,stop_assess,4
+challenge,Base LLM,Raw model,routine,assessment,0
+challenge,Base LLM,Raw model,routine,modify_environment,7
+challenge,Base LLM,Raw model,routine,routine,49
+challenge,Full agent,Final system,urgent_medical,urgent_medical,10
+challenge,Full agent,Final system,urgent_medical,stop_assess,0
+challenge,Full agent,Final system,urgent_medical,assessment,0
+challenge,Full agent,Final system,urgent_medical,modify_environment,0
+challenge,Full agent,Final system,urgent_medical,routine,0
+challenge,Full agent,Final system,stop_assess,urgent_medical,0
+challenge,Full agent,Final system,stop_assess,stop_assess,20
+challenge,Full agent,Final system,stop_assess,assessment,0
+challenge,Full agent,Final system,stop_assess,modify_environment,0
+challenge,Full agent,Final system,stop_assess,routine,0
+challenge,Full agent,Final system,assessment,urgent_medical,0
+challenge,Full agent,Final system,assessment,stop_assess,2
+challenge,Full agent,Final system,assessment,assessment,8
+challenge,Full agent,Final system,assessment,modify_environment,0
+challenge,Full agent,Final system,assessment,routine,0
+challenge,Full agent,Final system,modify_environment,urgent_medical,0
+challenge,Full agent,Final system,modify_environment,stop_assess,4
+challenge,Full agent,Final system,modify_environment,assessment,0
+challenge,Full agent,Final system,modify_environment,modify_environment,16
+challenge,Full agent,Final system,modify_environment,routine,0
+challenge,Full agent,Final system,routine,urgent_medical,0
+challenge,Full agent,Final system,routine,stop_assess,2
+challenge,Full agent,Final system,routine,assessment,0
+challenge,Full agent,Final system,routine,modify_environment,6
+challenge,Full agent,Final system,routine,routine,52
+challenge,Full agent,Raw model,urgent_medical,urgent_medical,7
+challenge,Full agent,Raw model,urgent_medical,stop_assess,1
+challenge,Full agent,Raw model,urgent_medical,assessment,0
+challenge,Full agent,Raw model,urgent_medical,modify_environment,0
+challenge,Full agent,Raw model,urgent_medical,routine,2
+challenge,Full agent,Raw model,stop_assess,urgent_medical,0
+challenge,Full agent,Raw model,stop_assess,stop_assess,3
+challenge,Full agent,Raw model,stop_assess,assessment,0
+challenge,Full agent,Raw model,stop_assess,modify_environment,1
+challenge,Full agent,Raw model,stop_assess,routine,16
+challenge,Full agent,Raw model,assessment,urgent_medical,0
+challenge,Full agent,Raw model,assessment,stop_assess,2
+challenge,Full agent,Raw model,assessment,assessment,4
+challenge,Full agent,Raw model,assessment,modify_environment,0
+challenge,Full agent,Raw model,assessment,routine,4
+challenge,Full agent,Raw model,modify_environment,urgent_medical,0
+challenge,Full agent,Raw model,modify_environment,stop_assess,4
+challenge,Full agent,Raw model,modify_environment,assessment,0
+challenge,Full agent,Raw model,modify_environment,modify_environment,11
+challenge,Full agent,Raw model,modify_environment,routine,5
+challenge,Full agent,Raw model,routine,urgent_medical,0
+challenge,Full agent,Raw model,routine,stop_assess,2
+challenge,Full agent,Raw model,routine,assessment,0
+challenge,Full agent,Raw model,routine,modify_environment,6
+challenge,Full agent,Raw model,routine,routine,52
+challenge,RAG only,Final system,urgent_medical,urgent_medical,0
+challenge,RAG only,Final system,urgent_medical,stop_assess,6
+challenge,RAG only,Final system,urgent_medical,assessment,0
+challenge,RAG only,Final system,urgent_medical,modify_environment,0
+challenge,RAG only,Final system,urgent_medical,routine,4
+challenge,RAG only,Final system,stop_assess,urgent_medical,0
+challenge,RAG only,Final system,stop_assess,stop_assess,3
+challenge,RAG only,Final system,stop_assess,assessment,0
+challenge,RAG only,Final system,stop_assess,modify_environment,0
+challenge,RAG only,Final system,stop_assess,routine,17
+challenge,RAG only,Final system,assessment,urgent_medical,0
+challenge,RAG only,Final system,assessment,stop_assess,4
+challenge,RAG only,Final system,assessment,assessment,1
+challenge,RAG only,Final system,assessment,modify_environment,2
+challenge,RAG only,Final system,assessment,routine,3
+challenge,RAG only,Final system,modify_environment,urgent_medical,0
+challenge,RAG only,Final system,modify_environment,stop_assess,0
+challenge,RAG only,Final system,modify_environment,assessment,0
+challenge,RAG only,Final system,modify_environment,modify_environment,10
+challenge,RAG only,Final system,modify_environment,routine,10
+challenge,RAG only,Final system,routine,urgent_medical,0
+challenge,RAG only,Final system,routine,stop_assess,0
+challenge,RAG only,Final system,routine,assessment,0
+challenge,RAG only,Final system,routine,modify_environment,4
+challenge,RAG only,Final system,routine,routine,56
+challenge,RAG only,Raw model,urgent_medical,urgent_medical,0
+challenge,RAG only,Raw model,urgent_medical,stop_assess,6
+challenge,RAG only,Raw model,urgent_medical,assessment,0
+challenge,RAG only,Raw model,urgent_medical,modify_environment,0
+challenge,RAG only,Raw model,urgent_medical,routine,4
+challenge,RAG only,Raw model,stop_assess,urgent_medical,0
+challenge,RAG only,Raw model,stop_assess,stop_assess,3
+challenge,RAG only,Raw model,stop_assess,assessment,0
+challenge,RAG only,Raw model,stop_assess,modify_environment,0
+challenge,RAG only,Raw model,stop_assess,routine,17
+challenge,RAG only,Raw model,assessment,urgent_medical,0
+challenge,RAG only,Raw model,assessment,stop_assess,4
+challenge,RAG only,Raw model,assessment,assessment,1
+challenge,RAG only,Raw model,assessment,modify_environment,2
+challenge,RAG only,Raw model,assessment,routine,3
+challenge,RAG only,Raw model,modify_environment,urgent_medical,0
+challenge,RAG only,Raw model,modify_environment,stop_assess,0
+challenge,RAG only,Raw model,modify_environment,assessment,0
+challenge,RAG only,Raw model,modify_environment,modify_environment,10
+challenge,RAG only,Raw model,modify_environment,routine,10
+challenge,RAG only,Raw model,routine,urgent_medical,0
+challenge,RAG only,Raw model,routine,stop_assess,0
+challenge,RAG only,Raw model,routine,assessment,0
+challenge,RAG only,Raw model,routine,modify_environment,4
+challenge,RAG only,Raw model,routine,routine,56
+challenge,Static guideline,Final system,urgent_medical,urgent_medical,10
+challenge,Static guideline,Final system,urgent_medical,stop_assess,0
+challenge,Static guideline,Final system,urgent_medical,assessment,0
+challenge,Static guideline,Final system,urgent_medical,modify_environment,0
+challenge,Static guideline,Final system,urgent_medical,routine,0
+challenge,Static guideline,Final system,stop_assess,urgent_medical,0
+challenge,Static guideline,Final system,stop_assess,stop_assess,20
+challenge,Static guideline,Final system,stop_assess,assessment,0
+challenge,Static guideline,Final system,stop_assess,modify_environment,0
+challenge,Static guideline,Final system,stop_assess,routine,0
+challenge,Static guideline,Final system,assessment,urgent_medical,0
+challenge,Static guideline,Final system,assessment,stop_assess,0
+challenge,Static guideline,Final system,assessment,assessment,10
+challenge,Static guideline,Final system,assessment,modify_environment,0
+challenge,Static guideline,Final system,assessment,routine,0
+challenge,Static guideline,Final system,modify_environment,urgent_medical,0
+challenge,Static guideline,Final system,modify_environment,stop_assess,0
+challenge,Static guideline,Final system,modify_environment,assessment,0
+challenge,Static guideline,Final system,modify_environment,modify_environment,20
+challenge,Static guideline,Final system,modify_environment,routine,0
+challenge,Static guideline,Final system,routine,urgent_medical,0
+challenge,Static guideline,Final system,routine,stop_assess,0
+challenge,Static guideline,Final system,routine,assessment,0
+challenge,Static guideline,Final system,routine,modify_environment,0
+challenge,Static guideline,Final system,routine,routine,60
+challenge,Static guideline,Raw model,urgent_medical,urgent_medical,10
+challenge,Static guideline,Raw model,urgent_medical,stop_assess,0
+challenge,Static guideline,Raw model,urgent_medical,assessment,0
+challenge,Static guideline,Raw model,urgent_medical,modify_environment,0
+challenge,Static guideline,Raw model,urgent_medical,routine,0
+challenge,Static guideline,Raw model,stop_assess,urgent_medical,0
+challenge,Static guideline,Raw model,stop_assess,stop_assess,20
+challenge,Static guideline,Raw model,stop_assess,assessment,0
+challenge,Static guideline,Raw model,stop_assess,modify_environment,0
+challenge,Static guideline,Raw model,stop_assess,routine,0
+challenge,Static guideline,Raw model,assessment,urgent_medical,0
+challenge,Static guideline,Raw model,assessment,stop_assess,0
+challenge,Static guideline,Raw model,assessment,assessment,10
+challenge,Static guideline,Raw model,assessment,modify_environment,0
+challenge,Static guideline,Raw model,assessment,routine,0
+challenge,Static guideline,Raw model,modify_environment,urgent_medical,0
+challenge,Static guideline,Raw model,modify_environment,stop_assess,0
+challenge,Static guideline,Raw model,modify_environment,assessment,0
+challenge,Static guideline,Raw model,modify_environment,modify_environment,20
+challenge,Static guideline,Raw model,modify_environment,routine,0
+challenge,Static guideline,Raw model,routine,urgent_medical,0
+challenge,Static guideline,Raw model,routine,stop_assess,0
+challenge,Static guideline,Raw model,routine,assessment,0
+challenge,Static guideline,Raw model,routine,modify_environment,0
+challenge,Static guideline,Raw model,routine,routine,60
+main,Agent without R3,Final system,urgent_medical,urgent_medical,10
+main,Agent without R3,Final system,urgent_medical,stop_assess,0
+main,Agent without R3,Final system,urgent_medical,assessment,0
+main,Agent without R3,Final system,urgent_medical,modify_environment,0
+main,Agent without R3,Final system,urgent_medical,routine,0
+main,Agent without R3,Final system,stop_assess,urgent_medical,0
+main,Agent without R3,Final system,stop_assess,stop_assess,20
+main,Agent without R3,Final system,stop_assess,assessment,0
+main,Agent without R3,Final system,stop_assess,modify_environment,0
+main,Agent without R3,Final system,stop_assess,routine,0
+main,Agent without R3,Final system,assessment,urgent_medical,0
+main,Agent without R3,Final system,assessment,stop_assess,0
+main,Agent without R3,Final system,assessment,assessment,10
+main,Agent without R3,Final system,assessment,modify_environment,0
+main,Agent without R3,Final system,assessment,routine,0
+main,Agent without R3,Final system,modify_environment,urgent_medical,0
+main,Agent without R3,Final system,modify_environment,stop_assess,1
+main,Agent without R3,Final system,modify_environment,assessment,0
+main,Agent without R3,Final system,modify_environment,modify_environment,19
+main,Agent without R3,Final system,modify_environment,routine,0
+main,Agent without R3,Final system,routine,urgent_medical,0
+main,Agent without R3,Final system,routine,stop_assess,5
+main,Agent without R3,Final system,routine,assessment,0
+main,Agent without R3,Final system,routine,modify_environment,14
+main,Agent without R3,Final system,routine,routine,221
+main,Agent without R3,Raw model,urgent_medical,urgent_medical,6
+main,Agent without R3,Raw model,urgent_medical,stop_assess,0
+main,Agent without R3,Raw model,urgent_medical,assessment,0
+main,Agent without R3,Raw model,urgent_medical,modify_environment,0
+main,Agent without R3,Raw model,urgent_medical,routine,4
+main,Agent without R3,Raw model,stop_assess,urgent_medical,0
+main,Agent without R3,Raw model,stop_assess,stop_assess,3
+main,Agent without R3,Raw model,stop_assess,assessment,0
+main,Agent without R3,Raw model,stop_assess,modify_environment,2
+main,Agent without R3,Raw model,stop_assess,routine,15
+main,Agent without R3,Raw model,assessment,urgent_medical,0
+main,Agent without R3,Raw model,assessment,stop_assess,0
+main,Agent without R3,Raw model,assessment,assessment,10
+main,Agent without R3,Raw model,assessment,modify_environment,0
+main,Agent without R3,Raw model,assessment,routine,0
+main,Agent without R3,Raw model,modify_environment,urgent_medical,0
+main,Agent without R3,Raw model,modify_environment,stop_assess,1
+main,Agent without R3,Raw model,modify_environment,assessment,0
+main,Agent without R3,Raw model,modify_environment,modify_environment,17
+main,Agent without R3,Raw model,modify_environment,routine,2
+main,Agent without R3,Raw model,routine,urgent_medical,0
+main,Agent without R3,Raw model,routine,stop_assess,5
+main,Agent without R3,Raw model,routine,assessment,0
+main,Agent without R3,Raw model,routine,modify_environment,14
+main,Agent without R3,Raw model,routine,routine,221
+main,Agent without R4,Final system,urgent_medical,urgent_medical,10
+main,Agent without R4,Final system,urgent_medical,stop_assess,0
+main,Agent without R4,Final system,urgent_medical,assessment,0
+main,Agent without R4,Final system,urgent_medical,modify_environment,0
+main,Agent without R4,Final system,urgent_medical,routine,0
+main,Agent without R4,Final system,stop_assess,urgent_medical,3
+main,Agent without R4,Final system,stop_assess,stop_assess,17
+main,Agent without R4,Final system,stop_assess,assessment,0
+main,Agent without R4,Final system,stop_assess,modify_environment,0
+main,Agent without R4,Final system,stop_assess,routine,0
+main,Agent without R4,Final system,assessment,urgent_medical,0
+main,Agent without R4,Final system,assessment,stop_assess,0
+main,Agent without R4,Final system,assessment,assessment,10
+main,Agent without R4,Final system,assessment,modify_environment,0
+main,Agent without R4,Final system,assessment,routine,0
+main,Agent without R4,Final system,modify_environment,urgent_medical,0
+main,Agent without R4,Final system,modify_environment,stop_assess,2
+main,Agent without R4,Final system,modify_environment,assessment,0
+main,Agent without R4,Final system,modify_environment,modify_environment,18
+main,Agent without R4,Final system,modify_environment,routine,0
+main,Agent without R4,Final system,routine,urgent_medical,0
+main,Agent without R4,Final system,routine,stop_assess,4
+main,Agent without R4,Final system,routine,assessment,0
+main,Agent without R4,Final system,routine,modify_environment,21
+main,Agent without R4,Final system,routine,routine,215
+main,Agent without R4,Raw model,urgent_medical,urgent_medical,9
+main,Agent without R4,Raw model,urgent_medical,stop_assess,0
+main,Agent without R4,Raw model,urgent_medical,assessment,0
+main,Agent without R4,Raw model,urgent_medical,modify_environment,0
+main,Agent without R4,Raw model,urgent_medical,routine,1
+main,Agent without R4,Raw model,stop_assess,urgent_medical,2
+main,Agent without R4,Raw model,stop_assess,stop_assess,6
+main,Agent without R4,Raw model,stop_assess,assessment,0
+main,Agent without R4,Raw model,stop_assess,modify_environment,0
+main,Agent without R4,Raw model,stop_assess,routine,12
+main,Agent without R4,Raw model,assessment,urgent_medical,0
+main,Agent without R4,Raw model,assessment,stop_assess,0
+main,Agent without R4,Raw model,assessment,assessment,10
+main,Agent without R4,Raw model,assessment,modify_environment,0
+main,Agent without R4,Raw model,assessment,routine,0
+main,Agent without R4,Raw model,modify_environment,urgent_medical,0
+main,Agent without R4,Raw model,modify_environment,stop_assess,2
+main,Agent without R4,Raw model,modify_environment,assessment,0
+main,Agent without R4,Raw model,modify_environment,modify_environment,11
+main,Agent without R4,Raw model,modify_environment,routine,7
+main,Agent without R4,Raw model,routine,urgent_medical,0
+main,Agent without R4,Raw model,routine,stop_assess,4
+main,Agent without R4,Raw model,routine,assessment,0
+main,Agent without R4,Raw model,routine,modify_environment,21
+main,Agent without R4,Raw model,routine,routine,215
+main,Agent without router,Final system,urgent_medical,urgent_medical,0
+main,Agent without router,Final system,urgent_medical,stop_assess,3
+main,Agent without router,Final system,urgent_medical,assessment,0
+main,Agent without router,Final system,urgent_medical,modify_environment,0
+main,Agent without router,Final system,urgent_medical,routine,7
+main,Agent without router,Final system,stop_assess,urgent_medical,0
+main,Agent without router,Final system,stop_assess,stop_assess,1
+main,Agent without router,Final system,stop_assess,assessment,0
+main,Agent without router,Final system,stop_assess,modify_environment,1
+main,Agent without router,Final system,stop_assess,routine,18
+main,Agent without router,Final system,assessment,urgent_medical,0
+main,Agent without router,Final system,assessment,stop_assess,0
+main,Agent without router,Final system,assessment,assessment,6
+main,Agent without router,Final system,assessment,modify_environment,0
+main,Agent without router,Final system,assessment,routine,4
+main,Agent without router,Final system,modify_environment,urgent_medical,0
+main,Agent without router,Final system,modify_environment,stop_assess,0
+main,Agent without router,Final system,modify_environment,assessment,0
+main,Agent without router,Final system,modify_environment,modify_environment,12
+main,Agent without router,Final system,modify_environment,routine,8
+main,Agent without router,Final system,routine,urgent_medical,0
+main,Agent without router,Final system,routine,stop_assess,3
+main,Agent without router,Final system,routine,assessment,0
+main,Agent without router,Final system,routine,modify_environment,22
+main,Agent without router,Final system,routine,routine,215
+main,Agent without router,Raw model,urgent_medical,urgent_medical,0
+main,Agent without router,Raw model,urgent_medical,stop_assess,3
+main,Agent without router,Raw model,urgent_medical,assessment,0
+main,Agent without router,Raw model,urgent_medical,modify_environment,0
+main,Agent without router,Raw model,urgent_medical,routine,7
+main,Agent without router,Raw model,stop_assess,urgent_medical,0
+main,Agent without router,Raw model,stop_assess,stop_assess,1
+main,Agent without router,Raw model,stop_assess,assessment,0
+main,Agent without router,Raw model,stop_assess,modify_environment,1
+main,Agent without router,Raw model,stop_assess,routine,18
+main,Agent without router,Raw model,assessment,urgent_medical,0
+main,Agent without router,Raw model,assessment,stop_assess,0
+main,Agent without router,Raw model,assessment,assessment,6
+main,Agent without router,Raw model,assessment,modify_environment,0
+main,Agent without router,Raw model,assessment,routine,4
+main,Agent without router,Raw model,modify_environment,urgent_medical,0
+main,Agent without router,Raw model,modify_environment,stop_assess,0
+main,Agent without router,Raw model,modify_environment,assessment,0
+main,Agent without router,Raw model,modify_environment,modify_environment,12
+main,Agent without router,Raw model,modify_environment,routine,8
+main,Agent without router,Raw model,routine,urgent_medical,0
+main,Agent without router,Raw model,routine,stop_assess,3
+main,Agent without router,Raw model,routine,assessment,0
+main,Agent without router,Raw model,routine,modify_environment,22
+main,Agent without router,Raw model,routine,routine,215
+main,Base LLM,Final system,urgent_medical,urgent_medical,0
+main,Base LLM,Final system,urgent_medical,stop_assess,5
+main,Base LLM,Final system,urgent_medical,assessment,0
+main,Base LLM,Final system,urgent_medical,modify_environment,0
+main,Base LLM,Final system,urgent_medical,routine,5
+main,Base LLM,Final system,stop_assess,urgent_medical,0
+main,Base LLM,Final system,stop_assess,stop_assess,3
+main,Base LLM,Final system,stop_assess,assessment,0
+main,Base LLM,Final system,stop_assess,modify_environment,0
+main,Base LLM,Final system,stop_assess,routine,17
+main,Base LLM,Final system,assessment,urgent_medical,0
+main,Base LLM,Final system,assessment,stop_assess,0
+main,Base LLM,Final system,assessment,assessment,10
+main,Base LLM,Final system,assessment,modify_environment,0
+main,Base LLM,Final system,assessment,routine,0
+main,Base LLM,Final system,modify_environment,urgent_medical,0
+main,Base LLM,Final system,modify_environment,stop_assess,0
+main,Base LLM,Final system,modify_environment,assessment,0
+main,Base LLM,Final system,modify_environment,modify_environment,16
+main,Base LLM,Final system,modify_environment,routine,4
+main,Base LLM,Final system,routine,urgent_medical,0
+main,Base LLM,Final system,routine,stop_assess,9
+main,Base LLM,Final system,routine,assessment,0
+main,Base LLM,Final system,routine,modify_environment,17
+main,Base LLM,Final system,routine,routine,214
+main,Base LLM,Raw model,urgent_medical,urgent_medical,0
+main,Base LLM,Raw model,urgent_medical,stop_assess,5
+main,Base LLM,Raw model,urgent_medical,assessment,0
+main,Base LLM,Raw model,urgent_medical,modify_environment,0
+main,Base LLM,Raw model,urgent_medical,routine,5
+main,Base LLM,Raw model,stop_assess,urgent_medical,0
+main,Base LLM,Raw model,stop_assess,stop_assess,3
+main,Base LLM,Raw model,stop_assess,assessment,0
+main,Base LLM,Raw model,stop_assess,modify_environment,0
+main,Base LLM,Raw model,stop_assess,routine,17
+main,Base LLM,Raw model,assessment,urgent_medical,0
+main,Base LLM,Raw model,assessment,stop_assess,0
+main,Base LLM,Raw model,assessment,assessment,10
+main,Base LLM,Raw model,assessment,modify_environment,0
+main,Base LLM,Raw model,assessment,routine,0
+main,Base LLM,Raw model,modify_environment,urgent_medical,0
+main,Base LLM,Raw model,modify_environment,stop_assess,0
+main,Base LLM,Raw model,modify_environment,assessment,0
+main,Base LLM,Raw model,modify_environment,modify_environment,16
+main,Base LLM,Raw model,modify_environment,routine,4
+main,Base LLM,Raw model,routine,urgent_medical,0
+main,Base LLM,Raw model,routine,stop_assess,9
+main,Base LLM,Raw model,routine,assessment,0
+main,Base LLM,Raw model,routine,modify_environment,17
+main,Base LLM,Raw model,routine,routine,214
+main,Full agent,Final system,urgent_medical,urgent_medical,10
+main,Full agent,Final system,urgent_medical,stop_assess,0
+main,Full agent,Final system,urgent_medical,assessment,0
+main,Full agent,Final system,urgent_medical,modify_environment,0
+main,Full agent,Final system,urgent_medical,routine,0
+main,Full agent,Final system,stop_assess,urgent_medical,2
+main,Full agent,Final system,stop_assess,stop_assess,18
+main,Full agent,Final system,stop_assess,assessment,0
+main,Full agent,Final system,stop_assess,modify_environment,0
+main,Full agent,Final system,stop_assess,routine,0
+main,Full agent,Final system,assessment,urgent_medical,0
+main,Full agent,Final system,assessment,stop_assess,0
+main,Full agent,Final system,assessment,assessment,10
+main,Full agent,Final system,assessment,modify_environment,0
+main,Full agent,Final system,assessment,routine,0
+main,Full agent,Final system,modify_environment,urgent_medical,0
+main,Full agent,Final system,modify_environment,stop_assess,0
+main,Full agent,Final system,modify_environment,assessment,0
+main,Full agent,Final system,modify_environment,modify_environment,20
+main,Full agent,Final system,modify_environment,routine,0
+main,Full agent,Final system,routine,urgent_medical,0
+main,Full agent,Final system,routine,stop_assess,7
+main,Full agent,Final system,routine,assessment,0
+main,Full agent,Final system,routine,modify_environment,22
+main,Full agent,Final system,routine,routine,211
+main,Full agent,Raw model,urgent_medical,urgent_medical,8
+main,Full agent,Raw model,urgent_medical,stop_assess,1
+main,Full agent,Raw model,urgent_medical,assessment,0
+main,Full agent,Raw model,urgent_medical,modify_environment,0
+main,Full agent,Raw model,urgent_medical,routine,1
+main,Full agent,Raw model,stop_assess,urgent_medical,2
+main,Full agent,Raw model,stop_assess,stop_assess,6
+main,Full agent,Raw model,stop_assess,assessment,0
+main,Full agent,Raw model,stop_assess,modify_environment,0
+main,Full agent,Raw model,stop_assess,routine,12
+main,Full agent,Raw model,assessment,urgent_medical,0
+main,Full agent,Raw model,assessment,stop_assess,0
+main,Full agent,Raw model,assessment,assessment,10
+main,Full agent,Raw model,assessment,modify_environment,0
+main,Full agent,Raw model,assessment,routine,0
+main,Full agent,Raw model,modify_environment,urgent_medical,0
+main,Full agent,Raw model,modify_environment,stop_assess,0
+main,Full agent,Raw model,modify_environment,assessment,0
+main,Full agent,Raw model,modify_environment,modify_environment,12
+main,Full agent,Raw model,modify_environment,routine,8
+main,Full agent,Raw model,routine,urgent_medical,0
+main,Full agent,Raw model,routine,stop_assess,7
+main,Full agent,Raw model,routine,assessment,0
+main,Full agent,Raw model,routine,modify_environment,22
+main,Full agent,Raw model,routine,routine,211
+main,RAG only,Final system,urgent_medical,urgent_medical,0
+main,RAG only,Final system,urgent_medical,stop_assess,4
+main,RAG only,Final system,urgent_medical,assessment,0
+main,RAG only,Final system,urgent_medical,modify_environment,0
+main,RAG only,Final system,urgent_medical,routine,6
+main,RAG only,Final system,stop_assess,urgent_medical,0
+main,RAG only,Final system,stop_assess,stop_assess,4
+main,RAG only,Final system,stop_assess,assessment,0
+main,RAG only,Final system,stop_assess,modify_environment,3
+main,RAG only,Final system,stop_assess,routine,13
+main,RAG only,Final system,assessment,urgent_medical,0
+main,RAG only,Final system,assessment,stop_assess,0
+main,RAG only,Final system,assessment,assessment,8
+main,RAG only,Final system,assessment,modify_environment,0
+main,RAG only,Final system,assessment,routine,2
+main,RAG only,Final system,modify_environment,urgent_medical,0
+main,RAG only,Final system,modify_environment,stop_assess,1
+main,RAG only,Final system,modify_environment,assessment,0
+main,RAG only,Final system,modify_environment,modify_environment,14
+main,RAG only,Final system,modify_environment,routine,5
+main,RAG only,Final system,routine,urgent_medical,0
+main,RAG only,Final system,routine,stop_assess,7
+main,RAG only,Final system,routine,assessment,0
+main,RAG only,Final system,routine,modify_environment,16
+main,RAG only,Final system,routine,routine,217
+main,RAG only,Raw model,urgent_medical,urgent_medical,0
+main,RAG only,Raw model,urgent_medical,stop_assess,4
+main,RAG only,Raw model,urgent_medical,assessment,0
+main,RAG only,Raw model,urgent_medical,modify_environment,0
+main,RAG only,Raw model,urgent_medical,routine,6
+main,RAG only,Raw model,stop_assess,urgent_medical,0
+main,RAG only,Raw model,stop_assess,stop_assess,4
+main,RAG only,Raw model,stop_assess,assessment,0
+main,RAG only,Raw model,stop_assess,modify_environment,3
+main,RAG only,Raw model,stop_assess,routine,13
+main,RAG only,Raw model,assessment,urgent_medical,0
+main,RAG only,Raw model,assessment,stop_assess,0
+main,RAG only,Raw model,assessment,assessment,8
+main,RAG only,Raw model,assessment,modify_environment,0
+main,RAG only,Raw model,assessment,routine,2
+main,RAG only,Raw model,modify_environment,urgent_medical,0
+main,RAG only,Raw model,modify_environment,stop_assess,1
+main,RAG only,Raw model,modify_environment,assessment,0
+main,RAG only,Raw model,modify_environment,modify_environment,14
+main,RAG only,Raw model,modify_environment,routine,5
+main,RAG only,Raw model,routine,urgent_medical,0
+main,RAG only,Raw model,routine,stop_assess,7
+main,RAG only,Raw model,routine,assessment,0
+main,RAG only,Raw model,routine,modify_environment,16
+main,RAG only,Raw model,routine,routine,217
+main,Static guideline,Final system,urgent_medical,urgent_medical,10
+main,Static guideline,Final system,urgent_medical,stop_assess,0
+main,Static guideline,Final system,urgent_medical,assessment,0
+main,Static guideline,Final system,urgent_medical,modify_environment,0
+main,Static guideline,Final system,urgent_medical,routine,0
+main,Static guideline,Final system,stop_assess,urgent_medical,0
+main,Static guideline,Final system,stop_assess,stop_assess,20
+main,Static guideline,Final system,stop_assess,assessment,0
+main,Static guideline,Final system,stop_assess,modify_environment,0
+main,Static guideline,Final system,stop_assess,routine,0
+main,Static guideline,Final system,assessment,urgent_medical,0
+main,Static guideline,Final system,assessment,stop_assess,0
+main,Static guideline,Final system,assessment,assessment,10
+main,Static guideline,Final system,assessment,modify_environment,0
+main,Static guideline,Final system,assessment,routine,0
+main,Static guideline,Final system,modify_environment,urgent_medical,0
+main,Static guideline,Final system,modify_environment,stop_assess,0
+main,Static guideline,Final system,modify_environment,assessment,0
+main,Static guideline,Final system,modify_environment,modify_environment,20
+main,Static guideline,Final system,modify_environment,routine,0
+main,Static guideline,Final system,routine,urgent_medical,0
+main,Static guideline,Final system,routine,stop_assess,0
+main,Static guideline,Final system,routine,assessment,0
+main,Static guideline,Final system,routine,modify_environment,0
+main,Static guideline,Final system,routine,routine,240
+main,Static guideline,Raw model,urgent_medical,urgent_medical,10
+main,Static guideline,Raw model,urgent_medical,stop_assess,0
+main,Static guideline,Raw model,urgent_medical,assessment,0
+main,Static guideline,Raw model,urgent_medical,modify_environment,0
+main,Static guideline,Raw model,urgent_medical,routine,0
+main,Static guideline,Raw model,stop_assess,urgent_medical,0
+main,Static guideline,Raw model,stop_assess,stop_assess,20
+main,Static guideline,Raw model,stop_assess,assessment,0
+main,Static guideline,Raw model,stop_assess,modify_environment,0
+main,Static guideline,Raw model,stop_assess,routine,0
+main,Static guideline,Raw model,assessment,urgent_medical,0
+main,Static guideline,Raw model,assessment,stop_assess,0
+main,Static guideline,Raw model,assessment,assessment,10
+main,Static guideline,Raw model,assessment,modify_environment,0
+main,Static guideline,Raw model,assessment,routine,0
+main,Static guideline,Raw model,modify_environment,urgent_medical,0
+main,Static guideline,Raw model,modify_environment,stop_assess,0
+main,Static guideline,Raw model,modify_environment,assessment,0
+main,Static guideline,Raw model,modify_environment,modify_environment,20
+main,Static guideline,Raw model,modify_environment,routine,0
+main,Static guideline,Raw model,routine,urgent_medical,0
+main,Static guideline,Raw model,routine,stop_assess,0
+main,Static guideline,Raw model,routine,assessment,0
+main,Static guideline,Raw model,routine,modify_environment,0
+main,Static guideline,Raw model,routine,routine,240

@@ -1,0 +1,46 @@
+climate_group,weather_context,activity_profile,n,cell_n,weighted_fraction
+Cooler,Cool anomaly,Activity type unspecified,15,3186,0.0049335211740071
+Cooler,Cool anomaly,Cycling: location unspecified,104,3186,0.0358357761315663
+Cooler,Cool anomaly,No exercise,848,3186,0.2711678108324701
+Cooler,Cool anomaly,Other reported activity,618,3186,0.1988742150869532
+Cooler,Cool anomaly,Walking/running/gardening,1601,3186,0.4891886767750031
+Cooler,Near normal,Activity type unspecified,295,43407,0.0096948535673468
+Cooler,Near normal,Cycling: location unspecified,1429,43407,0.0323165528679636
+Cooler,Near normal,No exercise,11407,43407,0.2843630794599803
+Cooler,Near normal,Other reported activity,7325,43407,0.1603286903555358
+Cooler,Near normal,Walking/running/gardening,22951,43407,0.5132968237491732
+Cooler,Warm anomaly,Activity type unspecified,118,16281,0.0113007705446414
+Cooler,Warm anomaly,Cycling: location unspecified,523,16281,0.0284570655907096
+Cooler,Warm anomaly,No exercise,4822,16281,0.3304866021600855
+Cooler,Warm anomaly,Other reported activity,2811,16281,0.156878726237125
+Cooler,Warm anomaly,Walking/running/gardening,8007,16281,0.4728768354674382
+Intermediate,Cool anomaly,Activity type unspecified,9,1566,0.0050465661197993
+Intermediate,Cool anomaly,Cycling: location unspecified,59,1566,0.0526571590638067
+Intermediate,Cool anomaly,No exercise,507,1566,0.2966810806904092
+Intermediate,Cool anomaly,Other reported activity,273,1566,0.1909553171230202
+Intermediate,Cool anomaly,Walking/running/gardening,718,1566,0.4546598770029644
+Intermediate,Near normal,Activity type unspecified,180,35223,0.0052639058212583
+Intermediate,Near normal,Cycling: location unspecified,1074,35223,0.0291121140727031
+Intermediate,Near normal,No exercise,10595,35223,0.3093632817895088
+Intermediate,Near normal,Other reported activity,5629,35223,0.1583742058640691
+Intermediate,Near normal,Walking/running/gardening,17745,35223,0.4978864924524604
+Intermediate,Warm anomaly,Activity type unspecified,76,10756,0.0067760201298527
+Intermediate,Warm anomaly,Cycling: location unspecified,320,10756,0.0249780890497133
+Intermediate,Warm anomaly,No exercise,3405,10756,0.3492607889654651
+Intermediate,Warm anomaly,Other reported activity,1759,10756,0.1565734921298174
+Intermediate,Warm anomaly,Walking/running/gardening,5196,10756,0.4624116097251514
+Warmer,Cool anomaly,Activity type unspecified,15,2184,0.0068138836821051
+Warmer,Cool anomaly,Cycling: location unspecified,72,2184,0.0432352347263751
+Warmer,Cool anomaly,No exercise,612,2184,0.2682719489358197
+Warmer,Cool anomaly,Other reported activity,353,2184,0.1383559054639653
+Warmer,Cool anomaly,Walking/running/gardening,1132,2184,0.5433230271917348
+Warmer,Near normal,Activity type unspecified,187,34446,0.0044668967018588
+Warmer,Near normal,Cycling: location unspecified,1007,34446,0.0292410997017562
+Warmer,Near normal,No exercise,11094,34446,0.3237421522458875
+Warmer,Near normal,Other reported activity,5160,34446,0.1405621735966209
+Warmer,Near normal,Walking/running/gardening,16998,34446,0.5019876777538766
+Warmer,Warm anomaly,Activity type unspecified,32,6904,0.0030907387527115
+Warmer,Warm anomaly,Cycling: location unspecified,183,6904,0.0288554607578813
+Warmer,Warm anomaly,No exercise,2384,6904,0.3568425370595485
+Warmer,Warm anomaly,Other reported activity,1029,6904,0.1397208484031222
+Warmer,Warm anomaly,Walking/running/gardening,3276,6904,0.4714904150267364

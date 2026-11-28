@@ -1,0 +1,443 @@
+[
+  {
+    "file": "results/R1/T01.csv",
+    "original_sheet": "T01_样本流程",
+    "source_workbook_sha256": "40369bdd15ceead4000514fce4f1d3a49cc19e240701ca91a42577f889f9b6a1",
+    "sha256": "1989dcce5ccbff1fd035d6d1a2b013ece6d1ec471489b1bc2f746ddee8263dd2",
+    "rows": 4
+  },
+  {
+    "file": "results/R1/T02.csv",
+    "original_sheet": "T02_加权特征",
+    "source_workbook_sha256": "40369bdd15ceead4000514fce4f1d3a49cc19e240701ca91a42577f889f9b6a1",
+    "sha256": "f3e9c20f1fe36001a6015a586ffd7c04cf6fb1b870e90f725cf6fc07c6db4266",
+    "rows": 112
+  },
+  {
+    "file": "results/R1/T03.csv",
+    "original_sheet": "T03_完整调整关联",
+    "source_workbook_sha256": "40369bdd15ceead4000514fce4f1d3a49cc19e240701ca91a42577f889f9b6a1",
+    "sha256": "4f4f6a1ca51ae0b1074a8bf4a00998d270c6b8cc4c21777568fc39dc401224eb",
+    "rows": 264
+  },
+  {
+    "file": "results/R1/T04.csv",
+    "original_sheet": "T04_活动别跌倒比例",
+    "source_workbook_sha256": "40369bdd15ceead4000514fce4f1d3a49cc19e240701ca91a42577f889f9b6a1",
+    "sha256": "38378e32439dbab8100a4a27fee4f73f9ba76c3e2dbd7cc35181ef08a534cc3c",
+    "rows": 24
+  },
+  {
+    "file": "results/R1/T05.csv",
+    "original_sheet": "T05_疾病功能活动流量",
+    "source_workbook_sha256": "40369bdd15ceead4000514fce4f1d3a49cc19e240701ca91a42577f889f9b6a1",
+    "sha256": "5d445d5fc47aff150329cffa7019d8a4179ce31cd338f7894462008cc5626be8",
+    "rows": 72
+  },
+  {
+    "file": "results/R1/T06.csv",
+    "original_sheet": "T06_州别描述",
+    "source_workbook_sha256": "40369bdd15ceead4000514fce4f1d3a49cc19e240701ca91a42577f889f9b6a1",
+    "sha256": "149b9d593fa978830fa535dfaafc6dd08b94133d7de99c13231ae2642a38fb6e",
+    "rows": 104
+  },
+  {
+    "file": "results/R1/T07.csv",
+    "original_sheet": "T07_变量缺失",
+    "source_workbook_sha256": "40369bdd15ceead4000514fce4f1d3a49cc19e240701ca91a42577f889f9b6a1",
+    "sha256": "bd7e56c6b890c388ec4200f318ed5373fe545fdb0a092e79868d312428662425",
+    "rows": 102
+  },
+  {
+    "file": "results/R1/P01.csv",
+    "original_sheet": "P01_疾病功能活动构成作图",
+    "source_workbook_sha256": "40369bdd15ceead4000514fce4f1d3a49cc19e240701ca91a42577f889f9b6a1",
+    "sha256": "aced4aa6a6fc8ac44a031f6bc197bed453eb2c76bf49aeb02cacace57b8de06f",
+    "rows": 72
+  },
+  {
+    "file": "results/R1/P02.csv",
+    "original_sheet": "P02_完整调整活动效应作图",
+    "source_workbook_sha256": "40369bdd15ceead4000514fce4f1d3a49cc19e240701ca91a42577f889f9b6a1",
+    "sha256": "8ad0425e62bd345374d3a9184d7e032f9b068918dd7a2ef94a55064101e7b9ac",
+    "rows": 44
+  },
+  {
+    "file": "results/R2/T01.csv",
+    "original_sheet": "T01_定义病例数",
+    "source_workbook_sha256": "f3dab02485f7627d8dbc25da55ce10eaa872546387feb4f3fe8e7b8753599364",
+    "sha256": "cc406abff20a12c617b3ad1a7fc450a681e8da28fa66ccd817397c47bec41b41",
+    "rows": 7
+  },
+  {
+    "file": "results/R2/T02.csv",
+    "original_sheet": "T02_场景人口率",
+    "source_workbook_sha256": "f3dab02485f7627d8dbc25da55ce10eaa872546387feb4f3fe8e7b8753599364",
+    "sha256": "9d052e1b411c677201b08cd02a1a4ded26ca0cb4df3cfc230fa5c9995bb80c32",
+    "rows": 240
+  },
+  {
+    "file": "results/R2/T03.csv",
+    "original_sheet": "T03_伤害后果",
+    "source_workbook_sha256": "f3dab02485f7627d8dbc25da55ce10eaa872546387feb4f3fe8e7b8753599364",
+    "sha256": "a29399f742d1f6b6e7947ecdc98fc6212095913b76e14fc59f5fb72a8af59f94",
+    "rows": 90
+  },
+  {
+    "file": "results/R2/T04.csv",
+    "original_sheet": "T04_年龄性别标准率",
+    "source_workbook_sha256": "f3dab02485f7627d8dbc25da55ce10eaa872546387feb4f3fe8e7b8753599364",
+    "sha256": "403b4fd3a24e22600ac3bb3fe2b32b58720a6f6aa0afeeb3e622a24d38afde18",
+    "rows": 70
+  },
+  {
+    "file": "results/R2/T05.csv",
+    "original_sheet": "T05_标准化年趋势",
+    "source_workbook_sha256": "f3dab02485f7627d8dbc25da55ce10eaa872546387feb4f3fe8e7b8753599364",
+    "sha256": "77c30c1ca511b4bbc81f4a6d256cfd553f94bc5f8e39dec5c0e31d6cf4bf0eef",
+    "rows": 14
+  },
+  {
+    "file": "results/R2/T06.csv",
+    "original_sheet": "T06_抽取格式对照",
+    "source_workbook_sha256": "f3dab02485f7627d8dbc25da55ce10eaa872546387feb4f3fe8e7b8753599364",
+    "sha256": "7b36dbd7f98303ba321510e4cdbaa6022ad23cdea71939f30108a95e219524c7",
+    "rows": 4
+  },
+  {
+    "file": "results/R2/T07.csv",
+    "original_sheet": "T07_抽取字段覆盖",
+    "source_workbook_sha256": "f3dab02485f7627d8dbc25da55ce10eaa872546387feb4f3fe8e7b8753599364",
+    "sha256": "088585676553ef7f1723d739a22ed7e09cc84f6ccc4658be42d0f472bd7c19ad",
+    "rows": 12
+  },
+  {
+    "file": "results/R2/T08.csv",
+    "original_sheet": "T08_机制规则探索",
+    "source_workbook_sha256": "f3dab02485f7627d8dbc25da55ce10eaa872546387feb4f3fe8e7b8753599364",
+    "sha256": "2953255703bed74b24adb39d5bd15cd7c7983c3fd9e9012e2ba253503a101407",
+    "rows": 120
+  },
+  {
+    "file": "results/R2/T09.csv",
+    "original_sheet": "T09_原始率趋势敏感性",
+    "source_workbook_sha256": "f3dab02485f7627d8dbc25da55ce10eaa872546387feb4f3fe8e7b8753599364",
+    "sha256": "06aeadcf0dc4534a2ea1d03f2d049e09928fd48d87e80811b29b50da492ff8ea",
+    "rows": 44
+  },
+  {
+    "file": "results/R2/P01.csv",
+    "original_sheet": "P01_场景负担与后果作图",
+    "source_workbook_sha256": "f3dab02485f7627d8dbc25da55ce10eaa872546387feb4f3fe8e7b8753599364",
+    "sha256": "225684f539c10f826ea5280ee4a13b6248acc06df1db9abb6cb55c357b817fed",
+    "rows": 10
+  },
+  {
+    "file": "results/R3/T01.csv",
+    "original_sheet": "T01_州气候背景",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "c1956c69c9af9f42c68193d15a77926152edaba6707ea79ca652c1e74d47a0da",
+    "rows": 48
+  },
+  {
+    "file": "results/R3/T02.csv",
+    "original_sheet": "T02_样本天气覆盖",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "b7e59d6114ed4bb24336b021903c9af4556cca5b274793cafcbaeb08806f482e",
+    "rows": 20
+  },
+  {
+    "file": "results/R3/T03.csv",
+    "original_sheet": "T03_气候群体画像",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "92b39ef919a3476850c3e61a7bbf747d20eaa75e622bb49ad142db4f7436debe",
+    "rows": 23
+  },
+  {
+    "file": "results/R3/T04.csv",
+    "original_sheet": "T04_暴露数据支持",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "d408dba9414d9697f5f3f32d709d5c004ac23652698dfb6c637b3332a5bf52cb",
+    "rows": 42
+  },
+  {
+    "file": "results/R3/T05.csv",
+    "original_sheet": "T05_温度对比及校正",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "c1d703270f3c44f97bbbcec8a6ecd4d2c9e4fa7f934a61632fa682dd7b818652",
+    "rows": 30
+  },
+  {
+    "file": "results/R3/T06.csv",
+    "original_sheet": "T06_正式交互检验",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "d5c5fb8675d2fd6d5aac4307db3095d3049f546ae94ce0c8f0be045dc4f15c25",
+    "rows": 13
+  },
+  {
+    "file": "results/R3/T07.csv",
+    "original_sheet": "T07_活动概率变化",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "837eb69cb33848d688a130740269384b2375b756f4a4aaf6b65c4ba45af33e7f",
+    "rows": 15
+  },
+  {
+    "file": "results/R3/T08.csv",
+    "original_sheet": "T08_活动与参与联合比较",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "97dd613e915f56fbbfba20e49ea188dd0ceaab6cfa1ab8cf76610fbd72b560ee",
+    "rows": 10
+  },
+  {
+    "file": "results/R3/T09.csv",
+    "original_sheet": "T09_健康脆弱性画像",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "8f71a8008ebc5ecae759b261cff471beebc7ef9bac27eb59695259d95604d0c2",
+    "rows": 54
+  },
+  {
+    "file": "results/R3/T10.csv",
+    "original_sheet": "T10_活动构成",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "ef578d7a0c02e901d0e8a3c141a9de34c723f4e161b52b5be48316f439e590ba",
+    "rows": 45
+  },
+  {
+    "file": "results/R3/T11.csv",
+    "original_sheet": "T11_同温不同背景",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "4678bf22f60c027fe33d35983d05550ece970d01950eb0221650f04cdcb2d339",
+    "rows": 17
+  },
+  {
+    "file": "results/R3/T12.csv",
+    "original_sheet": "T12_健康修饰对比",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "b5d8bc441e142830dc372c71b04cb56ad90f350d340ab59eda9fe665669f6d04",
+    "rows": 72
+  },
+  {
+    "file": "results/R3/T13.csv",
+    "original_sheet": "T13_温度曲线数据",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "e0e7f0323b45d926117429a637981168f454e3ea6688d2142b2a632dd85d9cbf",
+    "rows": 732
+  },
+  {
+    "file": "results/R3/T14.csv",
+    "original_sheet": "T14_模型收敛",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "ae3dc48796d4f64623cdb3fb1c62ccbe42362b1758720dd6f31eaa6cee554281",
+    "rows": 6
+  },
+  {
+    "file": "results/R3/S01.csv",
+    "original_sheet": "S01_纽约留出表现",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "c63a62dc87fc3e50c581dba29a263390a36e7bdecd007474217b29885931041c",
+    "rows": 2
+  },
+  {
+    "file": "results/R3/S02.csv",
+    "original_sheet": "S02_纽约配对误差变化",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "1c3f2260091c1f797ca575f2b538179ae72a04c2faf7e82b8390830171e33dad",
+    "rows": 2
+  },
+  {
+    "file": "results/R3/S03.csv",
+    "original_sheet": "S03_纽约逐日预测",
+    "source_workbook_sha256": "c6ca0ad6efbef6955236e9b07b72078cd750a6786e70449232941d2671e704d8",
+    "sha256": "9fa98252ca8a05444fedcc89f63bbbb716739ff99d8086754feb4f9ac578a316",
+    "rows": 258
+  },
+  {
+    "file": "results/R4/T01.csv",
+    "original_sheet": "T01_结局样本分母",
+    "source_workbook_sha256": "f1ceba7e9353ad64ff963a22bdc48324f8f91afd595cb06b60d72e879c59438e",
+    "sha256": "82a4beed032d7c5dcb76ff263a61db3202730e290e01c2c3dc5948d4cc5b2df9",
+    "rows": 9
+  },
+  {
+    "file": "results/R4/T02.csv",
+    "original_sheet": "T02_神经模型完整表现",
+    "source_workbook_sha256": "f1ceba7e9353ad64ff963a22bdc48324f8f91afd595cb06b60d72e879c59438e",
+    "sha256": "882c177ec274f72d1dd334cff58c3390784b7aef8ee62233eea6aa75859e62cf",
+    "rows": 20
+  },
+  {
+    "file": "results/R4/T03.csv",
+    "original_sheet": "T03_信息扩展配对差值",
+    "source_workbook_sha256": "f1ceba7e9353ad64ff963a22bdc48324f8f91afd595cb06b60d72e879c59438e",
+    "sha256": "2842b18ea5df99556ff49ce4c0fa343d0a85bcc684666a714aebaefe49e148dd",
+    "rows": 6
+  },
+  {
+    "file": "results/R4/T04.csv",
+    "original_sheet": "T04_源人群亚组",
+    "source_workbook_sha256": "f1ceba7e9353ad64ff963a22bdc48324f8f91afd595cb06b60d72e879c59438e",
+    "sha256": "6f406a24bcfcd58d5ad0b215700a4bb9be4b8b5ddbf33fa00007f37d6b46f51d",
+    "rows": 185
+  },
+  {
+    "file": "results/R4/T05.csv",
+    "original_sheet": "T05_源人群校准",
+    "source_workbook_sha256": "f1ceba7e9353ad64ff963a22bdc48324f8f91afd595cb06b60d72e879c59438e",
+    "sha256": "24deefeb53d578a2e7f340a006ffca021d81d3d230e6f530bc8b45e10f622f51",
+    "rows": 100
+  },
+  {
+    "file": "results/R4/T06.csv",
+    "original_sheet": "T06_各外层折表现",
+    "source_workbook_sha256": "f1ceba7e9353ad64ff963a22bdc48324f8f91afd595cb06b60d72e879c59438e",
+    "sha256": "da0950a4894e6499e00b55f254da806e6c98df47849505ee5ab44bcd358766ed",
+    "rows": 50
+  },
+  {
+    "file": "results/R4/T07.csv",
+    "original_sheet": "T07_新增变量缺失",
+    "source_workbook_sha256": "f1ceba7e9353ad64ff963a22bdc48324f8f91afd595cb06b60d72e879c59438e",
+    "sha256": "5fb2238a58d8201bcb686f2e789c4e823d9f6e11ebe941b9a6f60bbf5f9a45b9",
+    "rows": 7
+  },
+  {
+    "file": "results/R4/T08.csv",
+    "original_sheet": "T08_源分数决策曲线",
+    "source_workbook_sha256": "f1ceba7e9353ad64ff963a22bdc48324f8f91afd595cb06b60d72e879c59438e",
+    "sha256": "440a3dbd3e9efa8af9f74902e9f06cba1180250e2c1873bcabe57d4f02c80f69",
+    "rows": 970
+  },
+  {
+    "file": "results/R4/S01.csv",
+    "original_sheet": "S01_早期神经方法对照",
+    "source_workbook_sha256": "f1ceba7e9353ad64ff963a22bdc48324f8f91afd595cb06b60d72e879c59438e",
+    "sha256": "810414e9f670e9316bc72a0dff2bd4dc16e0da703cbadca4e709f935b3be434f",
+    "rows": 24
+  },
+  {
+    "file": "results/R4/S02.csv",
+    "original_sheet": "S02_早期输入消融",
+    "source_workbook_sha256": "f1ceba7e9353ad64ff963a22bdc48324f8f91afd595cb06b60d72e879c59438e",
+    "sha256": "f84e9a391e7824ec8a670b20b1b11745378d2e854e6b6ce3cf6fe066c73a6bab",
+    "rows": 5
+  },
+  {
+    "file": "results/R5/T01.csv",
+    "original_sheet": "T01_自动功能完整结果",
+    "source_workbook_sha256": "daeef6738aa077ddb0d60163b1f65664691c9b06ce27055a76ac2f0af26a4b1e",
+    "sha256": "944eeb663c108d901c3bb171b53376ce6041feae66e5bc5744b3cf1e45a6c807",
+    "rows": 24
+  },
+  {
+    "file": "results/R5/T02.csv",
+    "original_sheet": "T02_自动配对比较",
+    "source_workbook_sha256": "daeef6738aa077ddb0d60163b1f65664691c9b06ce27055a76ac2f0af26a4b1e",
+    "sha256": "da3a4ca66b80a97fb955001080380a99daaae3323736318e69645899cdb71f9e",
+    "rows": 12
+  },
+  {
+    "file": "results/R5/T03.csv",
+    "original_sheet": "T03_两轮对话",
+    "source_workbook_sha256": "daeef6738aa077ddb0d60163b1f65664691c9b06ce27055a76ac2f0af26a4b1e",
+    "sha256": "1b21e7c0a1f074d2c06aae0b8afd9fd5a8917253eb7e28c08e7930f9968f6837",
+    "rows": 36
+  },
+  {
+    "file": "results/R5/T04.csv",
+    "original_sheet": "T04_动作混淆矩阵",
+    "source_workbook_sha256": "daeef6738aa077ddb0d60163b1f65664691c9b06ce27055a76ac2f0af26a4b1e",
+    "sha256": "9d3f43d1a629f7284ee581c7f01744665ca5b08db075e08cc6c1b02b07de1d70",
+    "rows": 600
+  },
+  {
+    "file": "results/R5/T05.csv",
+    "original_sheet": "T05_自动输出完整性",
+    "source_workbook_sha256": "daeef6738aa077ddb0d60163b1f65664691c9b06ce27055a76ac2f0af26a4b1e",
+    "sha256": "2b62a8e3e6e407f04b03b2b0c8b1f8cb00cc8e12565c65173fa72d335ce5eaa9",
+    "rows": 24
+  },
+  {
+    "file": "results/R6/T01.csv",
+    "original_sheet": "T01_CHARLS样本流程",
+    "source_workbook_sha256": "572bff4da5e592c6fcc4fc71986097b07850d6e59cd3ae86fb88c3ea86a9b5fe",
+    "sha256": "9de1c114cc67b928dabb46565eced8cf9c91391022f0ae32120852aa09543b69",
+    "rows": 9
+  },
+  {
+    "file": "results/R6/T02.csv",
+    "original_sheet": "T02_迁移与更新表现",
+    "source_workbook_sha256": "572bff4da5e592c6fcc4fc71986097b07850d6e59cd3ae86fb88c3ea86a9b5fe",
+    "sha256": "318c7e7fb853862f50ee1406302be0364a0d751a7a186751ec7b591ecc38ce75",
+    "rows": 7
+  },
+  {
+    "file": "results/R6/T03.csv",
+    "original_sheet": "T03_中国队列亚组",
+    "source_workbook_sha256": "572bff4da5e592c6fcc4fc71986097b07850d6e59cd3ae86fb88c3ea86a9b5fe",
+    "sha256": "191f85759d12faf3ed596688ab6e67d3776cf1ed71cca687f6bccaf4ff747dca",
+    "rows": 12
+  },
+  {
+    "file": "results/R6/T04.csv",
+    "original_sheet": "T04_筛查名额与病例覆盖",
+    "source_workbook_sha256": "572bff4da5e592c6fcc4fc71986097b07850d6e59cd3ae86fb88c3ea86a9b5fe",
+    "sha256": "4d54d41c36223ac60ec326495897902b75621c8647e59f1dfc93e5f7a79fa757",
+    "rows": 16
+  },
+  {
+    "file": "results/R6/T05.csv",
+    "original_sheet": "T05_风险五分位",
+    "source_workbook_sha256": "572bff4da5e592c6fcc4fc71986097b07850d6e59cd3ae86fb88c3ea86a9b5fe",
+    "sha256": "0f897762a25d4eb62f61218b83d619b521e3c5bfc709197c93a4a2d40a7f4c24",
+    "rows": 10
+  },
+  {
+    "file": "results/R6/T06.csv",
+    "original_sheet": "T06_名额配对变化",
+    "source_workbook_sha256": "572bff4da5e592c6fcc4fc71986097b07850d6e59cd3ae86fb88c3ea86a9b5fe",
+    "sha256": "706fb06bed8ded71404569a8771d4e8ce67f876c8c3417f43777a8b297f2b797",
+    "rows": 8
+  },
+  {
+    "file": "results/R6/T07.csv",
+    "original_sheet": "T07_表现原因诊断",
+    "source_workbook_sha256": "572bff4da5e592c6fcc4fc71986097b07850d6e59cd3ae86fb88c3ea86a9b5fe",
+    "sha256": "376827d68efb81dcab800adf3bc84ce23bb71d6c494d346cfe1bdf5232b8004f",
+    "rows": 6
+  },
+  {
+    "file": "results/R6/T08.csv",
+    "original_sheet": "T08_映射敏感性",
+    "source_workbook_sha256": "572bff4da5e592c6fcc4fc71986097b07850d6e59cd3ae86fb88c3ea86a9b5fe",
+    "sha256": "e2cf5539272a9a5fb977364f018b177a10b4a43f923877e3095f96d8caa4f00f",
+    "rows": 4
+  },
+  {
+    "file": "results/R6/T09.csv",
+    "original_sheet": "T09_阈值权衡",
+    "source_workbook_sha256": "572bff4da5e592c6fcc4fc71986097b07850d6e59cd3ae86fb88c3ea86a9b5fe",
+    "sha256": "bde52e09eae6faa2b00cbd0dc2cdeafa8d8d56df50af10400ce69fbbceed9b46",
+    "rows": 17
+  },
+  {
+    "file": "results/R6/T10.csv",
+    "original_sheet": "T10_中国队列校准曲线",
+    "source_workbook_sha256": "572bff4da5e592c6fcc4fc71986097b07850d6e59cd3ae86fb88c3ea86a9b5fe",
+    "sha256": "68ebf613d72aa31ef7793309bcf4eecdc7629e4b8d9c0300737b9933b6c9c0d1",
+    "rows": 180
+  },
+  {
+    "file": "results/R6/T11.csv",
+    "original_sheet": "T11_仅源标签方法对照",
+    "source_workbook_sha256": "572bff4da5e592c6fcc4fc71986097b07850d6e59cd3ae86fb88c3ea86a9b5fe",
+    "sha256": "f7f9d37cad5b54fcc7b566df0e30592202efe660d17ba8e9a37f919cce13a6fd",
+    "rows": 3
+  },
+  {
+    "file": "results/R6/T12.csv",
+    "original_sheet": "T12_更新配对指标差值",
+    "source_workbook_sha256": "572bff4da5e592c6fcc4fc71986097b07850d6e59cd3ae86fb88c3ea86a9b5fe",
+    "sha256": "07e11b2d50d04090f7258004a61f80c19f80bbaba84872fc88517853725f2093",
+    "rows": 10
+  }
+]

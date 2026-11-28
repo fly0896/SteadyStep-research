@@ -1,0 +1,8 @@
+Copyright retained by the respective rights holders.
+
+This release provides public access for inspection of the accompanying study.
+No additional open-source or data redistribution license is asserted in this
+release. Third-party data, models, software dependencies, and linked sources
+retain their respective terms. The study team can confirm permissions and, if
+authorized, add a license for original code. The provider terms govern access
+to and reuse of third-party assets.

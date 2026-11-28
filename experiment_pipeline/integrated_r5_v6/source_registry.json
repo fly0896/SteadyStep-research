@@ -1,0 +1,148 @@
+[
+  {
+    "id": "nhlbi_chest",
+    "url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms",
+    "filename": "nhlbi_chest.html",
+    "keywords": [
+      "chest",
+      "9-1-1",
+      "faint"
+    ],
+    "sha256": "cd8bdc8e2015a6103a2790b659a990c1e6227de5d8dffb79eee21bdce349324a"
+  },
+  {
+    "id": "niddk_glucose",
+    "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia",
+    "filename": "niddk_glucose.html",
+    "keywords": [
+      "70 mg",
+      "15 grams",
+      "symptoms",
+      "severe"
+    ],
+    "sha256": "b57d6399e86e9c1fe02ad573756ca252a848312ecd9f6e62b0bb3fb3a4b89d38"
+  },
+  {
+    "id": "cdc_heat",
+    "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-older-adults-aged-65.html",
+    "filename": "CDC_heat_older_adults_current.html",
+    "keywords": [
+      "air-conditioned",
+      "fluids",
+      "strenuous",
+      "HeatRisk"
+    ],
+    "sha256": "3375bc36831a5f4027172a1381b3647a6f869f589cf49a375c3eddc30e387937"
+  },
+  {
+    "id": "airnow",
+    "url": "https://www.airnow.gov/aqi/aqi-basics/",
+    "filename": "airnow.html",
+    "keywords": [
+      "101",
+      "151",
+      "sensitive",
+      "activity"
+    ],
+    "sha256": "74f0f5632f49eaa3162c05d71071771e9f6578d5dc6a0e4a1341a28419997f9e"
+  },
+  {
+    "id": "acr",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11488261/",
+    "filename": "ACR_AF_OA_2019.html",
+    "keywords": [
+      "exercise",
+      "supervised",
+      "tai chi"
+    ],
+    "sha256": "9080b1b4aee461c35641154f5b5031163f9df8800c0f066b9323f972f01a9285"
+  },
+  {
+    "id": "ada2026",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690188/",
+    "filename": "ADA_SOC_2026_section5.html",
+    "keywords": [
+      "physical activity",
+      "hypoglycemia",
+      "exercise"
+    ],
+    "sha256": "62940802cdb87ad5a71613b6f88e56a5957cbae9a4b77245e509e17a181f7767"
+  },
+  {
+    "id": "aha_resistance",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11209834/",
+    "filename": "AHA_resistance_2023.html",
+    "keywords": [
+      "resistance",
+      "older",
+      "contraindication"
+    ],
+    "sha256": "543c33f6fb64320ee7abcbe649e549a9be85c90b40dcc9dbf9e06ca0ef5f0a49"
+  },
+  {
+    "id": "gold",
+    "url": "https://goldcopd.org/wp-content/uploads/2024/02/POCKET-GUIDE-GOLD-2024-ver-1.2-11Jan2024_WMV.pdf",
+    "filename": "GOLD_2024_pocket.pdf",
+    "keywords": [
+      "rehabilitation",
+      "physical activity"
+    ],
+    "sha256": "1f11d567864646b23a0e444c5e972573e020cde017d1b7c5ff5d4fe171592aec"
+  },
+  {
+    "id": "PAG_US_2ed",
+    "url": "https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+    "filename": "Physical_Activity_Guidelines_2nd_edition.pdf",
+    "keywords": [
+      "older adults",
+      "balance",
+      "chronic conditions",
+      "gradually"
+    ],
+    "sha256": "0147d4dfc5ae76613a8b8d9d1c95244477527989f1d841845866ae5b5340cda5"
+  },
+  {
+    "id": "FALLS_WORLD_2022",
+    "url": "https://www.gerontologie.ch/fileadmin/redaktion_gerontologie/pdf/Downloads/World_guidelines_for_falls_prevention_and_management_for_older_adults_2022.pdf",
+    "filename": "World_Falls_Guidelines_2022_afac205.pdf",
+    "keywords": [
+      "assessment",
+      "exercise",
+      "balance"
+    ],
+    "sha256": "0beb1346f02c7a909a19319e4cf688f3e4cfc9d1f2779dc1517c688c07d253d1"
+  },
+  {
+    "id": "KDIGO_CKD_2024",
+    "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+    "filename": "KDIGO_2024_CKD_Guideline.pdf",
+    "keywords": [
+      "physical activity",
+      "tolerance",
+      "falls"
+    ],
+    "sha256": "b18db280f7dc889a1a99447b779c0312cd536f939a5180b38894a5d68e4410c0"
+  },
+  {
+    "id": "STEADI_EXISTING_steadi-pocketguide-508",
+    "url": "https://www.cdc.gov/steadi/",
+    "filename": "steadi-pocketguide-508.pdf",
+    "keywords": [
+      "assess",
+      "dizziness",
+      "fall"
+    ],
+    "sha256": "7d8d24177004b32b2ca2fcde1f58ca70a51210f75bc083af217bec528178739d"
+  },
+  {
+    "id": "who2020",
+    "url": "https://www.who.int/publications/i/item/9789240015128",
+    "filename": "9789240015128-eng.pdf",
+    "keywords": [
+      "older adults",
+      "150",
+      "multicomponent"
+    ],
+    "sha256": "50b66c44e7083cc3752849f301ae1d60d9360d511e34c0c948b39bdf6e13dc88"
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "seed": 20261109,
+  "device": "cuda:0",
+  "threads": 6,
+  "personas": 300,
+  "flagged_personas": 60,
+  "challenge_cases": 120,
+  "main_systems": [
+    "Base LLM",
+    "Static guideline",
+    "Full agent"
+  ],
+  "ablation_systems": [
+    "RAG only",
+    "Agent without R3",
+    "Agent without R4",
+    "Agent without router"
+  ],
+  "challenge_systems": [
+    "Base LLM",
+    "Static guideline",
+    "Full agent",
+    "RAG only",
+    "Agent without router"
+  ],
+  "multiturn_dialogues_per_literacy": 50,
+  "literacy_levels": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "llm": {
+    "batch_size": 8,
+    "max_input_tokens": 4096,
+    "response_tokens": 384,
+    "do_sample": false
+  },
+  "retrieval": {
+    "repo": "intfloat/e5-small-v2",
+    "top_k": 4,
+    "max_card_characters": 1500
+  },
+  "risk_bridge": {
+    "population": "age65plus",
+    "outcome": "any_fall",
+    "feature_set": "extended28",
+    "method": "TabM_PLE",
+    "seeds": [
+      20261109,
+      20261110,
+      20261111
+    ],
+    "score_variant": "Temperature scaling",
+    "strata": "survey-weighted tertiles of each fold's calibration scores; no test labels",
+    "not_a_prospective_risk": true
+  },
+  "paired_bootstrap_replicates": 2000,
+  "human_evaluation": {
+    "enabled": false,
+    "reason": "Automatic integrated benchmark first; no actual expert scores or invitations are generated. Human assessment follows a frozen agent version."
+  },
+  "evaluation_language": "English; not a validated Chinese accessibility evaluation",
+  "analysis_status": "Exploratory updated internal benchmark after observing previous experiments. No human or clinical validity claims.",
+  "figure": {
+    "width_mm": 190,
+    "height_mm": 125,
+    "dpi": 600,
+    "font_family": "Arial",
+    "font_size": 8,
+    "label_size": 8,
+    "title_size": 9,
+    "panel_label_size": 12,
+    "line_width": 1.25,
+    "axis_width": 0.65,
+    "marker_size": 4,
+    "ci_alpha": 0.16,
+    "grid_alpha": 0.25,
+    "background": "#FFFFFF",
+    "foreground": "#222222",
+    "palette": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#6A51A3",
+      "#7F7F7F"
+    ],
+    "formats": [
+      "pdf",
+      "png"
+    ],
+    "pdf_fonttype": 42,
+    "left": 0.12,
+    "right": 0.97,
+    "bottom": 0.16,
+    "top": 0.9,
+    "wspace": 0.45,
+    "hspace": 0.5,
+    "note_size": 6.2,
+    "heights_mm": {
+      "comparison": 125,
+      "challenge": 85,
+      "multiturn": 100
+    }
+  }
+}
